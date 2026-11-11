@@ -1,0 +1,1855 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Watterscape Urban Residential | Deal D603 | Apartment Agents</title>
+  <meta name="description" content="From $1,249/mo. Up to 10 weeks free rent. Get today's pricing and the special at Watterscape Urban Residential in Allen, plus other apartments you'll love. Free, from a licensed Dallas apartment locator." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              dark: '#0F1338', purple: '#9DAAF2', coral: '#F5736C',
+              green: '#AECD81', yellow: '#FFD67B', gray: '#7A7A7A',
+            }
+          },
+          fontFamily: {
+            sans: ['DM Sans', 'system-ui', '-apple-system', 'sans-serif'],
+            serif: ['DM Serif Display', 'Georgia', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* ============================================================
+       DESIGN TOKENS — brand system inherited from rewards.html /
+       how-it-works.html. Spacing is a fixed scale, not ad-hoc steps.
+       ============================================================ */
+    :root {
+      --navy:      #0F1338;
+      --navy-2:    #1A2240;
+      --lav:       #9DAAF2;
+      --green:     #AECD81;
+      --yellow:    #FFD67B;
+      --coral:     #F5736C;
+      --ink:       #0F1338;
+      --ink-soft:  #4A4A6A;
+      --ink-mute:  #5A5A7A;
+      --paper:     #ffffff;
+      --paper-2:   #f8f9ff;
+      --btn:       #0d6efd;
+      --btn-hover: #0b5ed7;
+
+      /* spacing scale */
+      --s1: 8px;  --s2: 16px; --s3: 24px; --s4: 32px;
+      --s5: 48px; --s6: 64px; --s7: 88px;
+
+      /* layered, colour-tinted elevation system (base -> elevated -> floating) */
+      --sh-base:  0 1px 2px rgba(15,19,56,0.05), 0 2px 8px rgba(15,19,56,0.05);
+      --sh-elev:  0 1px 3px rgba(15,19,56,0.06), 0 6px 18px rgba(15,19,56,0.08), 0 18px 40px rgba(15,19,56,0.06);
+      --sh-float: 0 2px 6px rgba(15,19,56,0.08), 0 12px 28px rgba(15,19,56,0.12), 0 32px 72px rgba(15,19,56,0.12);
+      --sh-star:  0 2px 6px rgba(174,205,129,0.22), 0 14px 32px rgba(15,19,56,0.16), 0 36px 80px rgba(15,19,56,0.16);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'DM Sans', system-ui, sans-serif;
+      color: var(--ink); margin: 0; font-size: 1.0625rem; line-height: 1.7;
+      padding-top: 66px; background: #fff; overflow-x: hidden;
+    }
+    h1, h2, h3 { font-family: 'DM Serif Display', Georgia, serif; letter-spacing: -0.02em; }
+    h1 { letter-spacing: -0.03em; }
+    img { max-width: 100%; }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; }
+      html { scroll-behavior: auto; }
+    }
+
+    /* ---------------- NAV (verbatim system from sibling pages) ---------------- */
+    .nav-link { color: var(--navy); font-weight: 600; font-size: 1.05rem; text-decoration: none; transition: color 0.2s ease; }
+    .nav-link:hover { color: var(--lav); }
+    .nav-link:focus-visible { outline: 3px solid var(--lav); outline-offset: 3px; border-radius: 6px; }
+    .nav-link:active { color: #7b8ee8; }
+    .nav-logo { height: 38px; width: auto; max-width: 150px; object-fit: contain; object-position: left center; }
+
+    /* ---------------- BUTTONS ---------------- */
+    .btn-primary {
+      background-color: var(--btn); color: #fff; font-weight: 800; border-radius: 999px;
+      transition: background-color 0.2s ease, transform 0.15s cubic-bezier(.34,1.56,.64,1), box-shadow 0.2s ease;
+      border: none; cursor: pointer; display: inline-block; text-decoration: none;
+    }
+    .btn-primary:hover { background-color: var(--btn-hover); transform: translateY(-1px); box-shadow: 0 4px 16px rgba(13,110,253,0.4); }
+    .btn-primary:active { transform: translateY(0) scale(0.985); }
+    .btn-primary:focus-visible { outline: 3px solid var(--btn); outline-offset: 2px; }
+
+    .btn-coral { /* kept as the sibling pages define it (same blue pill) */
+      background-color: var(--btn); color: #fff; font-weight: 800; border-radius: 999px;
+      transition: background-color 0.2s ease, transform 0.15s cubic-bezier(.34,1.56,.64,1), box-shadow 0.2s ease;
+      border: none; cursor: pointer; display: inline-block; text-decoration: none;
+    }
+    .btn-coral:hover { background-color: var(--btn-hover); transform: translateY(-1px); box-shadow: 0 4px 16px rgba(13,110,253,0.4); }
+    .btn-coral:active { transform: translateY(0) scale(0.985); }
+    .btn-coral:focus-visible { outline: 3px solid var(--btn); outline-offset: 2px; }
+
+    /* Mobile nav CTA — declared after .btn-coral so its display wins */
+    .nav-cta-mobile { display: inline-flex !important; align-items: center; gap: 5px; white-space: nowrap; min-height: 44px; font-size: 0.86rem; padding-left: 14px; padding-right: 14px; }
+    @media (min-width: 1100px) { .nav-cta-mobile { display: none !important; } }
+    .nav-cta-desktop { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; min-height: 44px; }
+
+    /* inline text links on light surfaces — every state accounted for */
+    .inline-link {
+      color: #0b5ed7; font-weight: 600; text-decoration: underline; text-underline-offset: 3px;
+      text-decoration-thickness: 1.5px; text-decoration-color: rgba(11,94,215,0.4);
+      transition: color 0.2s ease, text-decoration-color 0.2s ease, opacity 0.15s ease;
+    }
+    .inline-link:hover { color: #0a53be; text-decoration-color: currentColor; }
+    .inline-link:focus-visible { outline: 3px solid var(--lav); outline-offset: 3px; border-radius: 4px; }
+    .inline-link:active { opacity: 0.7; }
+
+    .link-quiet { color: rgba(255,255,255,0.72); text-decoration: underline; text-underline-offset: 3px; transition: color 0.2s ease, opacity 0.2s ease; }
+    .link-quiet:hover { color: #fff; }
+    .link-quiet:focus-visible { outline: 2px solid var(--lav); outline-offset: 3px; border-radius: 4px; }
+    .link-quiet:active { opacity: 0.75; }
+
+    .section-badge {
+      display: inline-block; background: rgba(157,170,242,0.14); color: #6b78c4;
+      font-size: 0.82rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em;
+      border-radius: 20px; padding: 5px 14px;
+    }
+    .section-badge--dark { background: rgba(157,170,242,0.18); color: var(--lav); }
+
+    .check-item { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 10px; }
+    .check-icon { width: 22px; height: 22px; border-radius: 50%; background: var(--green); display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 4px; color: var(--navy); font-weight: 900; font-size: 0.7rem; }
+
+    /* ---------------- HERO (light lavender-white field) ----------------
+       Near-white base + low-opacity lavender/green radial washes + faint
+       grain. Text flips to dark navy; every hero surface is re-tuned for
+       a light field rather than inverted-on-navy.
+       ------------------------------------------------------------------ */
+    .hero {
+      background:
+        radial-gradient(880px 560px at 84% -14%, rgba(157,170,242,0.46) 0%, rgba(157,170,242,0) 62%),
+        radial-gradient(720px 520px at -10% 4%,  rgba(157,170,242,0.30) 0%, rgba(157,170,242,0) 58%),
+        radial-gradient(760px 520px at 46% 118%, rgba(174,205,129,0.20) 0%, rgba(174,205,129,0) 64%),
+        linear-gradient(180deg, #f6f6fd 0%, #fafaff 52%, #ffffff 100%);
+      position: relative; overflow: hidden;
+      padding: 24px 20px 34px;
+      border-bottom: 1px solid rgba(15,19,56,0.06);
+    }
+    /* SVG grain for depth — never a flat colour field. Multiply so it reads on light. */
+    .hero::before {
+      content: ''; position: absolute; inset: 0; pointer-events: none; opacity: 0.16; mix-blend-mode: multiply;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)' opacity='0.35'/%3E%3C/svg%3E");
+    }
+    .hero-inner { position: relative; z-index: 2; max-width: 1180px; margin: 0 auto; }
+    .hero h1 { color: var(--navy); font-size: clamp(2.5rem, 11vw, 4rem); line-height: 1.06; margin: 0 0 12px; }
+    .hero h1 .h1-beat { display: inline-block; margin-top: 0.14em; font-style: italic; color: #4A55B8; }
+    .hero h1 em { font-style: normal; color: inherit; }
+    .hero-kicker { color: #4C6B22; font-size: 0.82rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.16em; margin: 0 0 10px; }
+    .hero-sub { color: var(--navy); font-size: 1.25rem; line-height: 1.5; margin: 0 0 16px; }
+
+    .hero-pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; padding: 0; list-style: none; }
+    .hero-pill {
+      display: inline-flex; align-items: center; gap: 7px;
+      background: rgba(255,255,255,0.9); border: 1px solid rgba(157,170,242,0.6);
+      color: var(--navy); font-size: 0.9rem; font-weight: 600; border-radius: 999px; padding: 7px 13px;
+      box-shadow: 0 1px 2px rgba(15,19,56,0.04), 0 6px 16px rgba(90,104,190,0.10);
+      backdrop-filter: blur(4px);
+    }
+    .hero-pill i { color: #4C6B22; font-size: 0.8rem; }
+
+    /* ---------------- CTA CARD (no form fields — link-out only) ---------------- */
+    .form-card {
+      background: #fff; border-radius: 22px; padding: 18px 16px 16px;
+      box-shadow: var(--sh-float);
+      border: 1px solid rgba(255,255,255,0.5);
+      position: relative;
+    }
+    /* On the light hero field a white card needs its own definition:
+       lavender hairline + inner highlight + layered lavender-tinted shadow. */
+    .form-card--light {
+      border: 1px solid rgba(157,170,242,0.75);
+      box-shadow:
+        inset 0 1px 0 #fff,
+        0 1px 2px rgba(15,19,56,0.06),
+        0 10px 24px rgba(90,104,190,0.18),
+        0 30px 64px rgba(48,58,140,0.20);
+    }
+    .form-card__eyebrow { font-size: 0.82rem; font-weight: 800; letter-spacing: 0.13em; text-transform: uppercase; color: #5f6cbb; margin: 0 0 4px; }
+    .form-card__title { font-family: 'DM Serif Display', Georgia, serif; font-size: 1.35rem; line-height: 1.2; margin: 0 0 12px; color: var(--navy); }
+    .form-submit { width: 100%; min-height: 56px; font-size: 1.05rem; padding: 15px 20px; }
+    @media (min-width: 768px) {
+      .form-submit { width: fit-content; max-width: 100%; margin-left: auto; margin-right: auto; padding: 15px 36px; }
+    }
+    .form-micro { font-size: 0.88rem; color: #5c5c7d; line-height: 1.5; margin: 10px 0 0; text-align: center; }
+
+    /* ---------------- TRUST STRIP (light hero) ---------------- */
+    .trust-strip {
+      /* the award item carries the longest label ("Consumer's Choice Award Winners"), so it gets the widest column */
+      display: grid; grid-template-columns: 1.45fr 0.85fr 1fr; gap: 10px;
+      margin-top: 16px; border-top: 1px solid rgba(15,19,56,0.12); padding-top: 14px;
+    }
+    .trust-item { text-align: center; }
+    .trust-item .t-top { color: var(--navy); font-weight: 700; font-size: 0.95rem; line-height: 1.2; }
+    .trust-item .t-bot { color: #464a6d; font-size: 0.8rem; font-weight: 600; margin-top: 2px; display: block; line-height: 1.3; }
+    @media (min-width: 700px) { .trust-item .t-bot { text-transform: uppercase; letter-spacing: 0.06em; font-size: 0.78rem; } }
+    .stars { color: var(--yellow); letter-spacing: 1px; }
+    /* gold on a light field needs a darker amber to stay legible */
+    .trust-item .t-top.stars { color: #9a6c07; }
+
+    /* ---------------- HERO PHONE (flat device + depth planes) ----------------
+       The phone lies flat and does not move: it rides with the copy at 1x. The
+       page scroll scrubs the shortlist inside its screen (no idle motion, no loop),
+       opening on the Top Pick and reaching the second listing by the time the phone
+       leaves a desktop viewport, the third on a phone. Three planes still move at
+       their own rates for depth (copy and phone ride at 1x):
+         rear halo   0.70x  (lags 30%)   data-hp-rate="0.30"
+         chip A      1.12x  (leads 12%)  data-hp-rate="-0.12"
+         chip B      1.24x  (leads 24%)  data-hp-rate="-0.24"
+       Travel = rate x the hero runway (660px desktop, 440px single-column) so no
+       plane moves more than ~200px. The JS publishes --hp-p (0..1) on the section
+       and writes the plane and list transforms directly.
+       ----------------------------------------------------------------------- */
+    .hero { --hp-p: 0; }
+    /* the hero button sizes to its label on every width (it used to stretch full width on phones) */
+    .hero-cta { display: flex; flex-direction: column; align-items: flex-start; margin: 0 0 18px; }
+    .hero-cta .form-submit { width: auto; margin-left: 0; margin-right: 0; padding: 15px 34px; }
+    .hero-cta .form-micro { margin-top: 8px; text-align: left; align-self: flex-start; }
+
+    .hp-stage {
+      --pw: 262px;                              /* phone width */
+      --ph: calc(var(--pw) * 2.06);             /* phone height (71.6 x 147.6 mm body ratio) */
+      --bz: 9px;                                /* bezel */
+      --rad: calc(var(--pw) * 0.17);            /* outer corner radius */
+      position: relative; width: var(--pw); height: var(--ph);
+      margin: 26px auto 44px;                   /* room for the contact shadow */
+    }
+    .hero .trust-strip { position: relative; z-index: 4; }   /* never under a plane */
+    .hp-plane { position: absolute; will-change: transform; }
+
+    /* rear plane: soft lavender wash + a thin ring that the phone occludes */
+    .hp-plane--halo { z-index: 1; left: calc(50% - var(--pw) * 0.66); top: calc(50% - var(--pw) * 0.66); width: calc(var(--pw) * 1.32); height: calc(var(--pw) * 1.32); pointer-events: none; }
+    .hp-halo-wash {
+      position: absolute; inset: -12%; border-radius: 50%;
+      background: radial-gradient(closest-side, rgba(157,170,242,0.64) 0%, rgba(157,170,242,0.34) 42%, rgba(157,170,242,0) 100%);
+    }
+    .hp-halo-ring {
+      position: absolute; inset: 0; border-radius: 50%;
+      border: 1.5px solid rgba(157,170,242,0.62);
+      box-shadow: inset 0 0 0 1px rgba(255,255,255,0.7);
+      transform: translate(6%, -10%);
+    }
+
+    /* mid plane: the device */
+    .hp-plane--phone { z-index: 2; inset: 0; }
+    .hp-contact {
+      position: absolute; left: 6%; right: 2%; bottom: -26px; height: 54px; border-radius: 50%;
+      background: radial-gradient(closest-side, rgba(15,19,56,0.42), rgba(15,19,56,0.14) 55%, rgba(15,19,56,0) 100%);
+      filter: blur(7px); pointer-events: none;
+    }
+    .hp-phone { position: absolute; inset: 0; border-radius: var(--rad); }
+    .hp-back, .hp-body { position: absolute; inset: 0; border-radius: var(--rad); }
+
+    /* flat pose: a 2px darker rim around the body reads as the device's side edge */
+    .hp-back  { inset: -2px; background: #181b35; box-shadow: 0 30px 60px -20px rgba(15,19,56,0.55); }
+    .hp-body {
+      background: linear-gradient(160deg, #2c3157 0%, #151833 38%, #0f1230 100%);
+      box-shadow:
+        inset 0 0 0 1px rgba(255,255,255,0.22),
+        inset 0 0 0 3px rgba(15,19,56,0.9),
+        0 2px 4px rgba(15,19,56,0.22),
+        0 18px 36px -8px rgba(15,19,56,0.38),
+        0 56px 90px -24px rgba(48,58,140,0.40);
+    }
+    .hp-btn { position: absolute; background: #2a2e52; border-radius: 2px; }
+    .hp-btn--mute  { left: -5px; top: 17%;  width: 3px; height: 5%; }
+    .hp-btn--up    { left: -5px; top: 24%;  width: 3px; height: 9%; }
+    .hp-btn--down  { left: -5px; top: 34.5%; width: 3px; height: 9%; }
+    .hp-btn--power {
+      right: -6px; top: 26%; width: 4px; height: 13%;
+      background: linear-gradient(90deg, #3a3f68 0%, #8890c2 60%, #b9bfe0 100%);
+      box-shadow: 0 0 0 0.5px rgba(15,19,56,0.35);
+    }
+
+    .hp-screen {
+      position: absolute; inset: var(--bz); overflow: hidden;
+      border-radius: calc(var(--rad) - var(--bz));
+      background: #f3f4fb;                       /* solid ground: the list's own page colour */
+    }
+    /* the list lives in its own viewport under an opaque 44px status ground, so the rest
+       frame opens on the TOP PICKS header and cards scroll under the time and island */
+    .hp-viewport { position: absolute; left: 0; right: 0; top: 44px; bottom: 0; overflow: hidden; }
+    .hp-list { position: absolute; left: 0; top: 10px; width: 100%; will-change: transform; }   /* 10px of ground above the TOP PICKS header at rest */
+    .hp-list img { display: block; width: 100%; height: auto; max-width: none; transition: opacity 0.55s cubic-bezier(0.23, 1, 0.32, 1); }
+    .js .hp-list:not(.is-loaded) img { opacity: 0; }   /* fade-in only when the script is running; without JS the list simply shows */
+    .hp-list.is-failed img { display: none; }
+    .hp-status {
+      position: absolute; left: 0; right: 0; top: 0; height: 44px; pointer-events: none;
+      background: #f3f4fb;
+      display: flex; align-items: flex-start; justify-content: space-between; padding: 9px 16px 0 20px;
+      color: var(--navy); font-family: 'DM Sans', system-ui, sans-serif; font-weight: 700; font-size: 11px; letter-spacing: -0.01em; line-height: 1;
+    }
+    .hp-status svg { display: block; height: 10px; width: auto; }
+    .hp-status .hp-icons { display: flex; align-items: center; gap: 4px; }
+    .hp-island {
+      position: absolute; top: 8px; left: 50%; width: 32%; height: 20px; margin-left: -16%;
+      background: #0b0d1c; border-radius: 999px; box-shadow: inset 0 0 0 1px rgba(255,255,255,0.05);
+    }
+    .hp-island::after { content: ''; position: absolute; right: 8px; top: 50%; width: 7px; height: 7px; margin-top: -3.5px; border-radius: 50%; background: radial-gradient(circle at 35% 35%, #2a3050, #05060f 70%); }
+    .hp-home { position: absolute; left: 50%; bottom: 6px; width: 36%; height: 4px; margin-left: -18%; border-radius: 999px; background: rgba(15,19,56,0.55); }
+    .hp-glare {
+      position: absolute; inset: 0; pointer-events: none;
+      background:
+        linear-gradient(112deg, rgba(255,255,255,0) 34%, rgba(255,255,255,0.22) 41%, rgba(255,255,255,0.05) 49%, rgba(255,255,255,0) 60%),
+        linear-gradient(180deg, rgba(255,255,255,0.10), rgba(255,255,255,0) 18%);
+    }
+
+    /* foreground chips: real list data only, in front of the phone */
+    .hp-chip {
+      z-index: 3; display: flex; align-items: center; gap: 10px;
+      background: #fff; border: 1px solid rgba(157,170,242,0.7); border-radius: 14px; padding: 9px 12px;
+      color: var(--navy); font-family: 'DM Sans', system-ui, sans-serif; line-height: 1.2; white-space: nowrap;
+      box-shadow:
+        inset 0 1px 0 #fff,
+        0 1px 2px rgba(15,19,56,0.08),
+        0 10px 22px -6px rgba(15,19,56,0.28),
+        0 28px 48px -18px rgba(48,58,140,0.35);
+    }
+    .hp-chip { transition: opacity 0.35s ease-out; }
+    .hp-stage.is-past .hp-chip { opacity: 0; }   /* the chips carry the Top Pick's numbers, so they leave once that card has scrolled by */
+    .hp-chip--a { left: -34px; top: 54%; }
+    .hp-chip--b { right: -34px; bottom: -6px; }   /* straddles the bottom-right corner so it never sits on the property name at rest */
+    .hp-chip .hp-ico {
+      width: 34px; height: 34px; border-radius: 10px; flex-shrink: 0;
+      display: flex; align-items: center; justify-content: center;
+      background: rgba(174,205,129,0.32); color: #4C6B22; font-size: 0.85rem;
+    }
+    .hp-chip .hp-ico svg { width: 15px; height: 15px; display: block; }
+    .hp-chip .hp-thumb { width: 46px; height: 46px; border-radius: 10px; object-fit: cover; flex-shrink: 0; display: block; }
+    .hp-chip .hp-l1 { display: block; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: #4C6B22; margin: 0 0 3px; }
+    .hp-chip .hp-l2 { display: block; font-size: 0.92rem; font-weight: 700; margin: 0; }
+    .hp-chip .hp-price { display: block; font-size: 1.05rem; font-weight: 800; margin: 0 0 2px; }
+    .hp-chip .hp-price small { font-size: 0.72rem; font-weight: 600; color: #5c5c7d; margin-left: 2px; }
+    .hp-chip .hp-meta { display: block; font-size: 0.76rem; font-weight: 600; color: #5c5c7d; margin: 0; line-height: 1.35; }
+    .hp-chip .hp-dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: #5e9a2b; margin-right: 5px; vertical-align: 1px; }
+    .hp-chip .hp-avail { color: #3f6f0f; font-weight: 700; }
+
+    @media (min-width: 700px) {
+      .hero-cta { align-items: flex-start; }
+      .hero-cta .form-submit { margin-left: 0; margin-right: 0; }
+      .hero-cta .form-micro { align-self: flex-start; text-align: left; }
+      .hp-stage { --pw: 280px; margin: 32px auto 64px; }
+      .hp-chip--a { left: -56px; }
+      .hp-chip--b { right: -56px; }
+    }
+    @media (min-width: 1000px) {
+      .hero-cta { width: fit-content; }
+      .hp-stage {
+        --pw: 272px; --bz: 10px;
+        margin: 4px auto 0; justify-self: center;
+      }
+      .hp-plane--halo { left: calc(50% - var(--pw) * 0.72); top: calc(50% - var(--pw) * 0.72); width: calc(var(--pw) * 1.44); height: calc(var(--pw) * 1.44); }
+      .hp-chip--a { left: -92px; top: 41%; }
+      .hp-chip--b { right: -72px; bottom: 7%; }
+    }
+    @media (min-width: 1000px) and (max-width: 1279px) {
+      .hero { padding: 44px 24px 44px; }
+      .hero-inner { column-gap: 40px; }   /* keeps the three pills on one line at 1024 */
+    }
+    @media (min-width: 1280px) {
+      .hp-plane--halo { left: calc(50% - var(--pw) * 0.8); top: calc(50% - var(--pw) * 0.8); width: calc(var(--pw) * 1.6); height: calc(var(--pw) * 1.6); }
+    }
+    @media (min-width: 1280px) {
+      .hp-stage { --pw: 296px; margin-bottom: 28px; }
+      .trust-item { padding: 0 30px; }
+    }
+    @media (min-width: 1000px) {
+      .hero::after {
+        content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 56px; z-index: 3; pointer-events: none;
+        background: linear-gradient(180deg, rgba(255,255,255,0) 0%, #ffffff 100%);
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .hp-plane, .hp-list { transform: none !important; }
+      .hp-list img { transition: none; }
+    }
+
+    /* ---------------- SECTION SHELL ---------------- */
+    .sec { padding: var(--s6) 20px; }
+    @media (min-width: 700px) { .sec { padding: var(--s7) 24px; } }
+    .wrap { max-width: 1120px; margin: 0 auto; }
+    .wrap-narrow { max-width: 760px; margin: 0 auto; }
+    .sec h2 { font-size: clamp(1.75rem, 5.4vw, 2.75rem); line-height: 1.14; margin: 12px 0 14px; }
+    .sec p.lede { color: var(--ink-mute); font-size: 1.0625rem; line-height: 1.75; margin: 0 0 var(--s5); }
+    .rule { height: 1px; background: linear-gradient(to right, transparent, rgba(15,19,56,0.10) 18%, rgba(15,19,56,0.10) 82%, transparent); margin: 0 20px; }
+
+    /* ---------------- THREE STEPS: scroll-driven timeline ----------------
+       No cards. Three steps as oversized serif numerals + text on open space,
+       a track beside them that fills as the visitor scrolls (--st-p, 0..1,
+       published by the section script), and each numeral lighting up as the
+       fill reaches it. Entry reveals fire once. Transform/opacity only.
+       ---------------------------------------------------------------------- */
+    .steps { --st-p: 0; }
+    .steps-grid { display: grid; grid-template-columns: 1fr; gap: 40px; }
+    .steps-head .section-badge { margin-bottom: 4px; }
+    .steps-head h2 { margin-bottom: 12px; }
+    .steps-head .lede { margin-bottom: 20px; }
+    .steps-cta { display: inline-flex; align-items: center; gap: 10px; padding: 16px 30px; font-size: 1.02rem; min-height: 52px; }
+    /* below the two-column layout the button lives after "So what's the catch?"; the head copy is hidden */
+    .steps-head .steps-cta { display: none; }
+    .steps-cta--end { margin-top: 32px; }
+
+    /* three columns: a narrow gutter that carries the track and the dots, the numeral, the copy */
+    .st-list { position: relative; margin: 0; padding: 0; list-style: none; --st-gut: 22px; --st-col: 44px; --st-dot: 12px; }
+    .st-track, .st-fill {
+      position: absolute; left: calc(var(--st-gut) / 2 - 1px); width: 2px; top: 14px; bottom: 14px; border-radius: 2px;
+    }
+    .st-track { background: rgba(15,19,56,0.10); }
+    .st-fill {
+      background: linear-gradient(180deg, var(--lav) 0%, #4A55B8 100%);
+      transform-origin: 50% 0; transform: scaleY(var(--st-p)); will-change: transform;
+    }
+    .st-step { position: relative; display: grid; grid-template-columns: var(--st-gut) var(--st-col) 1fr; column-gap: 14px; align-items: start; padding: 4px 0; }
+    .st-step .st-num { grid-column: 2; }   /* the dot is absolutely positioned, so pin the flow items to their columns */
+    .st-step .st-body { grid-column: 3; }
+    .st-step + .st-step { margin-top: 44px; }
+    .st-num {
+      position: relative; height: 1em; font-family: 'DM Serif Display', Georgia, serif; font-size: 2.6rem; line-height: 1;
+      letter-spacing: -0.03em; font-variant-numeric: tabular-nums; text-align: left; margin-top: -0.12em;
+    }
+    /* two stacked layers cross-fade so only opacity animates */
+    .st-num > span { position: absolute; inset: 0; display: block; transition: opacity 0.45s cubic-bezier(0.23, 1, 0.32, 1); }
+    .st-num .st-num--dim { color: rgba(15,19,56,0.16); }
+    .st-num .st-num--on  { color: var(--navy); opacity: 0; }
+    .st-step.is-on .st-num .st-num--on { opacity: 1; }
+    .st-step.is-on .st-num .st-num--dim { opacity: 0; }
+    .st-dot {
+      position: absolute; left: calc(var(--st-gut) / 2 - 6px); top: var(--st-dot); width: 12px; height: 12px; border-radius: 50%;
+      background: #fff; box-shadow: inset 0 0 0 2px rgba(15,19,56,0.14); transition: opacity 0.3s ease-out; opacity: 0;
+    }
+    .st-step.is-on .st-dot { opacity: 1; box-shadow: inset 0 0 0 4px var(--lav); }
+    .st-body h3 { font-size: 1.32rem; line-height: 1.22; margin: 0.2em 0 8px; letter-spacing: -0.02em; }
+    .st-body p { margin: 0; color: var(--ink-mute); font-size: 1rem; line-height: 1.72; max-width: 52ch; }
+    .st-body strong { color: var(--navy); }
+
+    /* the catch: quiet Q&A on a hairline, no coloured bar, no box */
+    .st-catch { margin-top: 48px; padding-top: 28px; border-top: 1px solid rgba(15,19,56,0.10); }
+    .st-catch h3 { font-size: 1.25rem; margin: 0 0 10px; letter-spacing: -0.02em; }
+    .st-catch p { margin: 0; color: var(--ink-mute); font-size: 0.98rem; line-height: 1.75; max-width: 62ch; }
+    .st-catch p + p { margin-top: 12px; }
+
+    /* entry reveal: opacity + a 14px rise, once, staggered */
+    .st-in { opacity: 0; transform: translate3d(0, 14px, 0); transition: opacity 0.62s cubic-bezier(0.23, 1, 0.32, 1), transform 0.62s cubic-bezier(0.23, 1, 0.32, 1); }
+    .st-in.is-in { opacity: 1; transform: none; }
+    .st-in[data-st-delay="1"] { transition-delay: 0.07s; }
+    .st-in[data-st-delay="2"] { transition-delay: 0.14s; }
+    .st-in[data-st-delay="3"] { transition-delay: 0.21s; }
+
+    @media (min-width: 700px) {
+      .st-list { --st-col: 64px; --st-dot: 22px; }
+      .st-step { column-gap: 18px; }
+      .st-step + .st-step { margin-top: 56px; }
+      .st-num { font-size: 4rem; }
+      .st-body h3 { font-size: 1.5rem; }
+    }
+    @media (min-width: 1000px) {
+      .steps-grid { grid-template-columns: 0.85fr 1.15fr; gap: 72px; align-items: start; }
+      .steps-head { position: sticky; top: 96px; }
+      .steps-head .steps-cta { display: inline-flex; }
+      .steps-grid .steps-cta--end { display: none; }
+      .steps-head h2 { font-size: 3rem; line-height: 1.08; }
+      .st-step + .st-step { margin-top: 64px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .st-fill { transform: scaleY(1); }
+      .st-step .st-num--on, .st-step .st-dot { opacity: 1; }
+      .st-step .st-num--dim { opacity: 0; }
+      .st-in { opacity: 1; transform: none; transition: none; }
+    }
+
+    /* VALUE-STACK-CSS:START (copied from rewards.html by tools/website-hero/swap-value-stack.mjs; edit it there) */
+    .vs { --nav-h: 69px; --hair: rgba(15,19,56,0.10); --ink-pen: #4A55B8; --green-ink: #4C6B22; }
+    /* ---------------- MORE REWARD: the value stack ----------------
+       Everything the renter gets, as a pile of slabs, then the price on top.
+       Live (the stack script adds .vs--live once it has checked that every slab
+       fits the screen whole): each slab is sticky one step lower than the one
+       before it, so the top edges of earlier slabs stay in view as a pile while
+       the next one slides over them, and the slab underneath eases back (a small
+       scale-down and a faint navy veil). The navy total lands last, and then the
+       whole pile leaves together. Nothing is pinned: the pile builds inside the
+       content's own height, plus a short hold after each tall slab so its lower
+       lines are not covered the moment it lands. Covered slabs drop their own ground shadow as the next slab lands, so
+       the clip that hides a covered slab's lower part never cuts a shadow.
+       Static (no JS, reduced motion, screens too short to hold a slab): a ledger, not
+       a column of cards. The items are rows on hairlines; only the cash (green stock)
+       and the total (navy) stay cards. Print keeps the cards as a plain list.
+       One radius scale: 22 slab, 12 icon.
+       ----------------------------------------------------------- */
+    .vs { position: relative; isolation: isolate; background: #fff; --vs-t0: 16px; --vs-step: 12px; --vs-gap: 20px; }
+    /* the ground: two soft blooms behind the pile and the page grain, both feathered
+       out at the top and bottom so the section meets its neighbours without a seam */
+    .vs::before, .vs::after { content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+    .vs::before {
+      background:
+        radial-gradient(64% 30% at 100% 38%, rgba(157,170,242,0.16) 0%, rgba(157,170,242,0) 100%),
+        radial-gradient(60% 28% at 0% 74%, rgba(174,205,129,0.14) 0%, rgba(174,205,129,0) 100%);
+    }
+    .vs::after {
+      opacity: 0.12; mix-blend-mode: multiply;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)' opacity='0.35'/%3E%3C/svg%3E");
+      -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 160px, #000 calc(100% - 160px), transparent 100%);
+              mask-image: linear-gradient(180deg, transparent 0, #000 160px, #000 calc(100% - 160px), transparent 100%);
+    }
+    .vs .vs-h { font-size: clamp(2rem, 8.6vw, 3.4rem); line-height: 1.06; letter-spacing: -0.03em; margin: 0 0 var(--s2); color: var(--navy); }
+    /* one sentence per line; the last beat in the sibling page's indigo italic */
+    .vs-h .vs-l { display: block; }
+    .vs-h .vs-beat { margin-top: 0.06em; font-style: italic; color: var(--ink-pen); }
+    .vs .vs-lede { margin: 0 0 var(--s4); max-width: 34rem; color: var(--ink-mute); font-size: 1.0625rem; line-height: 1.7; text-wrap: pretty; }
+
+    .vs-pile { position: relative; display: flex; flex-direction: column; gap: var(--vs-gap); }
+    .vs-slab {
+      position: relative; border-radius: 22px; padding: 22px 20px 24px; transform-origin: 50% 0;
+      background: #fff; border: 1px solid rgba(15,19,56,0.08);
+      /* a lip that catches light and a short shadow up onto the slab below (so each
+         stepped edge reads as a separate sheet); the layered drop is the shade below */
+      box-shadow:
+        inset 0 1px 0 #fff,
+        0 -1px 4px rgba(15,19,56,0.05),
+        0 1px 2px rgba(15,19,56,0.06);
+    }
+    /* the slab's ground shadow, on its own layer so the live pile can let it go as the
+       slab is covered (a covered slab's shadow would otherwise be cut by its clip) */
+    .vs-shade { position: absolute; inset: -1px; z-index: -1; border-radius: inherit; pointer-events: none;
+      box-shadow: 0 8px 20px -8px rgba(15,19,56,0.14), 0 26px 48px -24px rgba(48,58,140,0.24); }
+    .vs-veil { position: absolute; inset: -1px; z-index: 3; border-radius: inherit; background: var(--navy); opacity: 0; pointer-events: none; }
+    .vs-lift { display: none; position: absolute; inset: 0; z-index: -1; border-radius: inherit; pointer-events: none; opacity: 0;
+      box-shadow: 0 16px 34px -12px rgba(15,19,56,0.20), 0 40px 72px -30px rgba(48,58,140,0.30); }
+
+    .vs-top { display: flex; align-items: center; gap: 12px; margin: 0 0 12px; }
+    .vs-ico {
+      flex: 0 0 auto; width: 40px; height: 40px; border-radius: 12px; display: flex; align-items: center; justify-content: center;
+      font-size: 1rem; color: var(--navy); background: rgba(157,170,242,0.22); box-shadow: inset 0 0 0 1px rgba(107,120,196,0.20);
+    }
+    .vs .vs-t { margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: clamp(1.32rem, 5.9vw, 1.45rem); line-height: 1.18; letter-spacing: -0.02em; color: var(--navy); text-wrap: balance; }
+    /* a two-sentence title keeps each sentence whole, one per line */
+    .vs-t .vs-s { display: block; }
+    .vs .vs-d { margin: 0; color: var(--ink-soft); font-size: 1rem; line-height: 1.65; text-wrap: pretty; }
+
+    /* 1 and 3: the extra promises sit under a hairline */
+    .vs .vs-bul { list-style: none; margin: 16px 0 0; padding: 16px 0 0; border-top: 1px solid var(--hair); display: grid; gap: 10px; }
+    .vs .vs-bul li { display: grid; grid-template-columns: 22px minmax(0, 1fr); column-gap: 12px; align-items: start; margin: 0; color: var(--navy); font-size: 0.97rem; font-weight: 500; line-height: 1.5; }
+    .vs-tick { width: 22px; height: 22px; margin-top: 1px; border-radius: 50%; background: var(--green); color: var(--navy); font-size: 0.6rem; display: flex; align-items: center; justify-content: center; }
+    /* 3: what the mover quotes come without: a plain cross on lavender rather than a tick
+       (the slashed phone and handshake glyphs blurred into smudges at this size) */
+    /* a card's "learn more" link (John 2026-10-12): the cash card links to the rewards page, the mover card to the
+       moving-quotes page. A text link, not a button, so the price card stays the stack's only strong call. */
+    .vs .vs-more { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; margin: 10px 0 -10px; color: #0b5ed7; font-size: 0.97rem; font-weight: 700; text-decoration: underline; text-decoration-color: rgba(11,94,215,0.35); text-decoration-thickness: 1.5px; text-underline-offset: 4px; transition: color 0.2s ease, text-decoration-color 0.2s ease, opacity 0.15s ease; }
+    .vs .vs-more svg { width: 0.55em; height: 1.1em; flex: none; transition: transform 0.2s cubic-bezier(.34,1.56,.64,1); }
+    .vs .vs-more:hover { color: #0a53be; text-decoration-color: currentColor; }
+    .vs .vs-more:hover svg { transform: translateX(3px); }
+    .vs .vs-more:focus-visible { outline: 3px solid var(--lav); outline-offset: 3px; border-radius: 6px; }
+    .vs .vs-more:active { opacity: 0.7; }
+    .vs-slab--cash .vs-more { color: var(--green-ink); text-decoration-color: rgba(76,107,34,0.4); }
+    .vs-slab--cash .vs-more:hover { color: #3b5419; }
+    .vs-tick--no { background: rgba(157,170,242,0.30); box-shadow: inset 0 0 0 1px rgba(107,120,196,0.26); font-size: 0.72rem; }
+
+    /* 2: the cash, on green stock (the body names the three apps; no app tiles are drawn) */
+    .vs-slab--cash { background: linear-gradient(180deg, #F7FBF1 0%, #F1F7E7 100%); border-color: rgba(76,107,34,0.16); }
+    .vs-slab--cash .vs-ico { background: var(--green); box-shadow: inset 0 1px 0 rgba(255,255,255,0.45), 0 1px 2px rgba(76,107,34,0.22); }
+    .vs-t .vs-cash { color: var(--green-ink); white-space: nowrap; }
+
+    /* 4: the utilities on lavender stock */
+    .vs-slab--util { background: linear-gradient(180deg, #F7F8FF 0%, #F2F4FE 100%); border-color: rgba(107,120,196,0.16); }
+    .vs-slab--util .vs-ico { background: #fff; }
+
+    /* the total: navy stock, the label, a sum rule, then the price at the foot. No
+       icons are summed: a truck and a bolt over "$0" read as a move and utilities that
+       cost nothing, and the renter still pays the movers and the bills. Live, the
+       script may give the card a min-height so it covers the foot of the slab it lands
+       on (every slab further down is clipped above that); the spare height opens
+       between the label and the price, never as a bare band. */
+    .vs-slab.vs-total { padding: 0; background: none; border: 0; box-shadow: none; }
+    .vs-tcard {
+      position: relative; border-radius: 22px; border: 1px solid rgba(15,19,56,0.9);
+      display: flex; flex-direction: column;
+      padding: 24px 22px 22px; color: #fff; container-type: inline-size;
+      background:
+        radial-gradient(90% 70% at 100% 100%, rgba(174,205,129,0.14) 0%, rgba(174,205,129,0) 70%),
+        radial-gradient(80% 60% at 0% 0%, rgba(157,170,242,0.16) 0%, rgba(157,170,242,0) 70%),
+        var(--navy);
+      box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.12),
+        0 -1px 4px rgba(15,19,56,0.08),
+        0 2px 6px rgba(15,19,56,0.18),
+        0 14px 32px -10px rgba(15,19,56,0.30),
+        0 34px 64px -30px rgba(48,58,140,0.34);
+    }
+    .vs .vs-tl { margin: 0; color: #fff; font-family: 'DM Serif Display', Georgia, serif; font-size: clamp(1.32rem, 5.9vw, 1.45rem); line-height: 1.18; letter-spacing: -0.02em; }
+    /* the price is the stack's punchline, not the page's peak: about a quarter of the
+       card's width, and in white, because the page's green belongs to the reward ($250)
+       and $0 is the cost, not the cash */
+    .vs .vs-amt {
+      margin: auto 0 0; padding: 18px 0 0; position: relative;
+      font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: 4.5rem; font-size: min(25cqw, 4.75rem); line-height: 0.8; letter-spacing: -0.04em;
+      color: #fff; font-variant-numeric: lining-nums;
+    }
+    .vs .vs-tcard .vs-tl { margin-bottom: 22px; }
+    /* the sum line: a double rule, as under a column of figures */
+    .vs .vs-amt::before {
+      content: ''; position: absolute; left: 0; right: 0; top: 0; height: 4px;
+      border-top: 1px solid rgba(157,170,242,0.32); border-bottom: 1px solid rgba(157,170,242,0.32);
+    }
+
+    @media (min-width: 700px) {
+      .vs { --vs-t0: 24px; --vs-step: 12px; --vs-gap: 24px; }
+      .vs-grid { max-width: 640px; margin: 0 auto; }
+      .vs-slab { padding: 28px 30px 30px; }
+      .vs-top { gap: 14px; }
+      .vs-ico { width: 44px; height: 44px; font-size: 1.05rem; }
+      .vs-tcard { padding: 28px 30px 26px; }
+      .vs .vs-tl { font-size: 1.62rem; }
+      .vs .vs-t { font-size: 1.62rem; }
+      .vs .vs-d { font-size: 1.0625rem; }
+    }
+    /* desktop: the heading holds on the left while the pile builds on the right */
+    @media (min-width: 1024px) {
+      .vs { --vs-t0: 40px; --vs-step: 14px; --vs-gap: 28px; }
+      .vs-grid { max-width: 1120px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr); column-gap: 64px; align-items: start; }
+      .vs .vs-h { font-size: clamp(2.8rem, 3.9vw, 3.6rem); margin-bottom: var(--s3); }
+      .vs .vs-lede { font-size: 1.125rem; margin-bottom: 0; max-width: 24rem; }
+      .vs-slab { padding: 30px 34px 32px; }
+      .vs-tcard { padding: 30px 34px 28px; }
+      .vs .vs-tl { font-size: 1.75rem; }
+      .vs .vs-t { font-size: 1.75rem; }
+      .vs .vs-bul li { font-size: 1rem; }
+    }
+
+    /* live: only on screen, only with motion allowed, only once the script has checked
+       the pile fits (it sets .vs--live). The script also writes three numbers:
+       --vs-mb, a bottom margin per slab that sets where its sticky hold ends (a sticky
+       box is held while its MARGIN box stays inside the pile), chosen so every slab lets
+       go at the moment the landed total does and the pile leaves as one piece;
+       --vs-mt, the next slab's top margin, which cancels that margin in the layout and
+       adds a short hold after a tall slab, so it stays whole for a beat before the next
+       one covers its lower lines; and --vs-tch, the total card's height. Print, the
+       ledger and reduced motion never read them. */
+    @media screen and (prefers-reduced-motion: no-preference) {
+      .vs--live .vs-slab {
+        position: sticky; top: calc(var(--nav-h) + var(--vs-t0) + var(--i, 0) * var(--vs-step)); will-change: transform;
+        margin-top: var(--vs-mt, 0px); margin-bottom: var(--vs-mb, 0px);
+      }
+      .vs--live .vs-tcard { min-height: var(--vs-tch, 0px); }
+      .vs--live .vs-lift { display: block; }
+    }
+    /* desktop, every screen mode: the heading holds beside the list instead of leaving
+       the left column blank beside it (live, the script also centres it on the pile) */
+    @media screen and (min-width: 1024px) {
+      .vs-head { position: sticky; top: calc(var(--nav-h) + var(--vs-t0)); }
+    }
+
+    /* static: a ledger. No JS (html without .js) or the script chose the static list
+       (.vs--flat: reduced motion, or a screen too short to hold a slab whole). */
+    html:not(.js) .vs-pile, .vs--flat .vs-pile { gap: 0; }
+    html:not(.js) .vs-slab:not(.vs-slab--cash):not(.vs-total), .vs--flat .vs-slab:not(.vs-slab--cash):not(.vs-total) {
+      background: none; border: 0; border-top: 1px solid var(--hair); border-radius: 0; box-shadow: none; padding: 28px 0;
+    }
+    html:not(.js) .vs-slab:not(.vs-slab--cash):not(.vs-total) .vs-shade, .vs--flat .vs-slab:not(.vs-slab--cash):not(.vs-total) .vs-shade { display: none; }
+    html:not(.js) .vs-slab--cash, .vs--flat .vs-slab--cash { margin: 4px 0 28px; }
+    html:not(.js) .vs-slab--cash + .vs-slab:not(.vs-total), .vs--flat .vs-slab--cash + .vs-slab:not(.vs-total) { border-top-color: transparent; padding-top: 0; }
+    html:not(.js) .vs-total, .vs--flat .vs-total { margin-top: 4px; }
+    html:not(.js) .vs-slab--util .vs-ico, .vs--flat .vs-slab--util .vs-ico { background: rgba(157,170,242,0.22); }
+    html:not(.js) .vs .vs-bul, .vs--flat .vs-bul { border-top: 0; padding-top: 0; margin-top: 14px; }
+
+    @media print {
+      .vs-slab, .vs-head { position: relative !important; top: auto !important; transform: none !important; -webkit-clip-path: none !important; clip-path: none !important; }
+      .vs-slab.vs-total, .vs-head { min-height: 0 !important; }
+      .vs-veil, .vs-lift { display: none !important; }
+      .vs-shade { opacity: 1 !important; }
+    }
+    /* VALUE-STACK-CSS:END */
+
+    /* Sample-shortlist card CSS (.example-banner / .brief-line / .rec-*) lived
+       here and was removed with its section. See the marker comment in the body
+       for why, and what has to ship before it comes back. */
+
+
+    /* ---------------- WALL OF REVIEWS (masonry) ----------------
+       CSS multi-column masonry, same pattern as index.html:
+       1 column on mobile, 3 on desktop. Cards never break across columns. */
+    .reviews-wall { margin-top: 40px; column-count: 1; column-gap: 20px; }
+    @media (min-width: 768px) { .reviews-wall { column-count: 2; column-gap: 22px; } }
+    @media (min-width: 1000px) { .reviews-wall { column-count: 3; column-gap: 24px; } }
+    .tcard {
+      background: #fff; border: 1px solid rgba(15,19,56,0.07); border-radius: 18px; padding: 20px;
+      box-shadow: var(--sh-base);
+      break-inside: avoid; -webkit-column-break-inside: avoid; page-break-inside: avoid;
+      margin-bottom: 20px; display: inline-block; width: 100%;
+    }
+    .tcard p { color: var(--navy); font-size: 1rem; line-height: 1.72; margin: 8px 0 14px; }
+    .tcard .stars { color: #C98A12; font-size: 1.05rem; }
+    .tavatar { width: 38px; height: 38px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: 0.75rem; color: #fff; flex-shrink: 0; }
+    .tname { font-weight: 700; font-size: 0.95rem; color: var(--navy); }
+    .review-link { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-weight: 700; color: var(--navy); text-decoration: none; box-shadow: inset 0 -2px 0 var(--lav); transition: color 0.2s ease, box-shadow 0.2s ease, transform 0.15s ease; }
+    .review-link:hover { color: #6b78c4; box-shadow: inset 0 -2px 0 #6b78c4; transform: translateY(-1px); }
+    .review-link:focus-visible { outline: 3px solid var(--lav); outline-offset: 4px; border-radius: 4px; }
+    .review-link:active { transform: translateY(0); }
+
+    /* ---------------- FAQ ---------------- */
+    .faq-item { background: #fff; border: 1px solid rgba(15,19,56,0.14); border-radius: 16px; overflow: hidden; margin-bottom: 12px; transition: border-color 0.2s ease, box-shadow 0.2s ease; }
+    .faq-item:hover { border-color: rgba(157,170,242,0.8); }
+    .faq-item.open { border-color: var(--lav); box-shadow: var(--sh-base); }
+    .faq-btn { width: 100%; min-height: 56px; text-align: left; background: none; border: none; cursor: pointer; font-family: 'DM Sans', sans-serif; font-weight: 700; font-size: 1rem; color: var(--navy); padding: 16px 18px; display: flex; justify-content: space-between; align-items: center; gap: 14px; transition: color 0.2s ease; }
+    .faq-btn:hover { color: #6b78c4; }
+    .faq-btn:focus-visible { outline: 3px solid var(--lav); outline-offset: -3px; border-radius: 14px; }
+    .faq-btn:active { opacity: 0.8; }
+    .faq-icon { width: 22px; height: 22px; flex-shrink: 0; transition: transform 0.3s cubic-bezier(.34,1.3,.64,1); color: var(--lav); }
+    .faq-item.open .faq-icon { transform: rotate(180deg); }
+    .faq-content { max-height: 0; overflow: hidden; transition: max-height 0.35s ease; color: var(--ink-mute); font-size: 0.98rem; line-height: 1.75; }
+    .faq-item.open .faq-content { max-height: 600px; }
+    .faq-content-inner { padding: 0 18px 18px; }
+    .faq-content-inner p { margin: 0; }
+    .faq-content-inner p + p { margin-top: 12px; }
+
+    /* ---------------- FINAL CTA ---------------- */
+    .cta-sec { padding: var(--s6) 20px; position: relative; overflow: hidden; }
+    @media (min-width: 700px) { .cta-sec { padding: var(--s7) 24px; } }
+    .cta-bg { position: absolute; inset: 0; z-index: 0; }
+    .cta-bg img { width: 100%; height: 100%; object-fit: cover; object-position: center; filter: grayscale(100%); }
+    .cta-bg .veil { position: absolute; inset: 0; background: rgba(15,19,56,0.9); }
+    .cta-glow { position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 760px; max-width: 130%; height: 100%; background: radial-gradient(ellipse at center top, rgba(157,170,242,0.16) 0%, transparent 62%); pointer-events: none; z-index: 1; }
+
+    /* ---------------- FOOTER (system) ---------------- */
+    .site-footer { background: var(--navy); color: #fff; padding: 48px 20px 32px; }
+    .footer-inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
+    .footer-col h4 { font-size: 0.95rem; font-weight: 700; color: #fff; text-transform: uppercase; letter-spacing: 0.08em; margin: 0 0 16px; }
+    .footer-col ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px; }
+    .footer-col ul a { color: #fff; font-size: 1rem; text-decoration: none; transition: color 0.2s ease; display: inline-flex; align-items: center; min-height: 44px; }
+    .footer-col p { font-size: 1rem; line-height: 1.8; margin: 0; }
+    .footer-col a { color: #fff; text-decoration: none; transition: color 0.2s ease; }
+    .footer-col a:hover { color: var(--lav); }
+    .footer-col a:focus-visible { outline: 2px solid var(--lav); outline-offset: 3px; border-radius: 4px; }
+    .footer-col a:active { opacity: 0.7; }
+    .social-icons { display: flex; gap: 12px; margin-top: 4px; }
+    .social-icon { width: 46px; height: 46px; border-radius: 50%; background: var(--lav); color: var(--navy); display: flex; align-items: center; justify-content: center; font-size: 1.05rem; text-decoration: none; transition: background-color 0.2s ease, transform 0.15s ease; }
+    .social-icon:hover { background: #b8c3f7; transform: scale(1.08); }
+    .social-icon:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+    .social-icon:active { transform: scale(0.96); }
+    .footer-bottom { max-width: 1200px; margin: 32px auto 0; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 20px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+    .footer-bottom p { font-size: 0.95rem; color: #fff; margin: 0; }
+    .footer-bottom-links { display: flex; gap: 20px; flex-wrap: wrap; }
+    .footer-bottom-links a { font-size: 0.95rem; color: #fff; text-decoration: none; transition: color 0.2s ease; display: inline-flex; align-items: center; min-height: 44px; }
+    .footer-bottom-links a:hover { color: var(--lav); }
+    .footer-bottom-links a:focus-visible { outline: 2px solid var(--lav); outline-offset: 3px; border-radius: 4px; }
+    .footer-bottom-links a:active { opacity: 0.7; }
+    .site-footer p a:focus-visible { outline: 2px solid var(--lav); outline-offset: 3px; border-radius: 4px; }
+    nav button:active { opacity: 0.65; }
+
+    /* ============================================================
+       BREAKPOINTS — mobile is the design; desktop adapts.
+       ============================================================ */
+    @media (min-width: 700px) {
+      .hero { padding: 56px 24px 64px; }
+      .form-card { padding: 26px 24px 22px; }
+      .form-card__title { font-size: 1.5rem; }
+      .trust-item .t-top { font-size: 1.05rem; }
+    }
+    @media (min-width: 1000px) {
+      .hero { padding: 68px 24px 64px; }
+      /* two-row grid: copy + trust strip in column 1, the phone spans both rows in column 2, so
+         the strip sits under the copy and the hero fits a 768px-tall viewport. The DOM is unchanged:
+         .hero-layout becomes display: contents and its children join .hero-inner's grid. */
+      .hero-inner { display: grid; grid-template-columns: 1.05fr 0.95fr; column-gap: 56px; align-items: center; }
+      .hero-layout { display: contents; }
+      .hero-copy { grid-column: 1; grid-row: 1; }
+      .hero .trust-strip { grid-column: 1; grid-row: 2; justify-self: start; }
+      .hp-stage { grid-column: 2; grid-row: 1 / 3; align-self: center; }
+      .hero h1 { font-size: clamp(2.8rem, 4.4vw, 4rem); }
+      .hero-sub { font-size: 1.15rem; }
+      .trust-strip {
+        display: inline-grid; grid-auto-flow: column; align-items: center;
+        gap: 0; margin: 26px 0 0; padding: 14px 8px; border-top: none;
+        background: rgba(255,255,255,0.72); border: 1px solid rgba(157,170,242,0.5);
+        border-radius: 16px; backdrop-filter: blur(4px);
+        box-shadow: 0 1px 2px rgba(15,19,56,0.04), 0 8px 22px rgba(90,104,190,0.10);
+      }
+      .trust-item { padding: 0 18px; }
+      .trust-item .t-top, .trust-item .t-bot { white-space: nowrap; }
+      .trust-item + .trust-item { border-left: 1px solid rgba(15,19,56,0.12); }
+    }
+    @media (max-width: 900px) { .footer-inner { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 640px) { .footer-inner { grid-template-columns: 1fr; } }
+  </style>
+  <style>
+    /* PHONES ONLY (John, 2026-10-05): body paragraphs at 18px. Product-screen text inside the moving-quotes panel,
+       the fine print under the hero button and the phone line in the closing section keep their sizes. */
+    @media (max-width: 699px) {
+      .steps-head .lede, .st-body p, .st-catch p,
+      #move-demo .mx-lede, #move-demo .mx-promise-txt, #move-demo .mx-body, #move-demo.mx-live .mx-body, #move-demo .mx-coda p,
+      .sec p.lede, .faq-content-inner, .tcard p { font-size: 18px; }
+      #signup-bottom h2 + p { font-size: 18px !important; }   /* its size is set inline */
+      /* sub-headings at one size: step titles, the catch, the two cards closing the moving-quotes section */
+      .st-body h3, .st-catch h3, #move-demo .mx-coda h3 { font-size: 22px; text-wrap: balance; }
+      /* FAQ questions match their 18px answers */
+      .faq-btn > span:first-child { font-size: 18px; }
+      /* the three moving-quotes step titles (tabs over the quote screen) */
+      #move-demo .mx-title, #move-demo.mx-live .mx-title { font-size: 18px; }
+    }
+  </style>
+
+  <style>
+    /* ---------- search page: centered copy-only hero, survey card, next steps ---------- */
+    .hero--search { padding: 32px 20px 30px; }
+    .hero--search .hero-inner { max-width: 760px; display: block; text-align: center; }
+    .hero--search .hero-copy { margin: 0 auto; }
+    .hero--search .hero-pills { justify-content: center; margin-bottom: 0; }
+    .hero--search .hero-sub { max-width: 34em; margin-left: auto; margin-right: auto; }
+    .hero--search .trust-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 22px auto 0; padding-top: 14px; border-top: 1px solid rgba(15,19,56,0.12); max-width: 560px; }
+    .hero--search h1 { font-size: clamp(2.3rem, 9.5vw, 3.6rem); }
+    @media (min-width: 700px) { .hero--search { padding: 52px 24px 48px; } }
+    @media (min-width: 1000px) { .hero--search { padding: 64px 24px 56px; } .hero--search .hero-inner { display: block; } .hero--search h1 { font-size: clamp(2.8rem, 4.4vw, 3.8rem); } }
+
+    .survey-sec { padding: 36px 20px var(--s6); background: #fff; }
+    @media (min-width: 700px) { .survey-sec { padding: 40px 24px var(--s7); } }
+    .survey-card { padding: 20px 10px 18px; }
+    @media (min-width: 700px) { .survey-card { padding: 30px 30px 26px; } }
+    .form-card__intro { margin: 0 0 16px; color: var(--ink-mute); font-size: 1rem; line-height: 1.65; }
+    .survey-frame { border-radius: 16px; overflow: hidden; background: #ffffff; border: 1px solid rgba(15,19,56,0.08); }
+    .survey-frame iframe { display: block; width: 100%; box-sizing: content-box; padding-bottom: 20px; background: #fff; }
+    .survey-card .form-micro { font-size: 0.88rem; color: #5c5c7d; line-height: 1.5; margin: 14px 0 0; text-align: center; }
+    /* the form without its card (search page, John 2026-10-13): the survey sits right under the nav */
+    .survey-sec--bare { padding-top: 12px; }   /* a little room above the progress bar (John 2026-10-13); NEXT still fits a 664px-tall phone view */
+    @media (min-width: 700px) { .survey-sec--bare { padding-top: 28px; } }
+    .survey-card--bare { padding: 0; }
+    .survey-card--bare .survey-frame { border: 0; border-radius: 0; }   /* no outline around the form either */
+
+    .next-steps { display: grid; grid-template-columns: 1fr; gap: 12px; margin-top: var(--s4); }
+    @media (min-width: 700px) { .next-steps { grid-template-columns: repeat(3, 1fr); gap: 16px; } }
+    .next-step { display: flex; gap: 14px; align-items: flex-start; background: var(--paper-2); border: 1px solid rgba(15,19,56,0.08); border-radius: 16px; padding: 16px 18px; box-shadow: var(--sh-base); }
+    .next-num { width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'DM Serif Display', serif; font-size: 1.2rem; flex-shrink: 0; background: var(--lav); color: var(--navy); box-shadow: 0 2px 6px rgba(157,170,242,0.35), 0 10px 24px rgba(90,104,190,0.30); }
+    .next-step p { margin: 0; color: var(--ink-soft); font-size: 0.97rem; line-height: 1.6; }
+    .next-step strong { color: var(--navy); }
+  </style>
+  <style>
+    /* deal form title: bigger than the generic card title so the deal reads first; deal number in the action blue */
+    #deal-title { font-size: 1.8rem; line-height: 1.14; letter-spacing: -0.02em; margin: 2px 0 16px; }
+    @media (min-width: 700px) { #deal-title { font-size: 2.2rem; } }
+    #deal-label, .deal-label { color: #0d6efd; }
+    .deal-title-2 { font-size: 1.8rem; line-height: 1.14; letter-spacing: -0.02em; margin: 2px 0 16px; }
+    @media (min-width: 700px) { .deal-title-2 { font-size: 2.2rem; } }
+    /* the second form, after the reviews (John 2026-10-12): same card on the page's white, one normal section gap */
+    .survey-sec--end { padding-top: var(--s6); }   /* keeps .survey-sec's side gutters and bottom padding */
+    /* "Why trust us" header lines up with the FAQ column above it (John 2026-10-09): the reviews use the wide .wrap
+       (1120px) but the badge, headline and intro sit in the same 760px column as .wrap-narrow. Cards stay full width. */
+    #reviews > .wrap > .section-badge, #reviews > .wrap > h2, #reviews > .wrap > .lede { margin-left: max(0px, calc((100% - 760px) / 2)); }
+    /* ONE hero section holds the Dallas copy AND the form (John 2026-10-09): the hero background runs behind both,
+       no divider line. --deal-gap is the ONE spacing used above the kicker and between the copy and the form card (John:
+       the top space must equal the copy-to-form space). Two classes so these beat .hero's own media-query padding. */
+    :root { --deal-gap: 22px; }
+    @media (min-width: 700px) { :root { --deal-gap: 28px; } }
+    /* +3px: the fixed nav is 3px taller than the body's top offset, so it covers the first 3px of the page */
+    .hero.deal-hero { padding: calc(var(--deal-gap) + 3px) 0 0; border-bottom: 0; }
+    .deal-hero .deal-pitch { position: relative; z-index: 1; max-width: 760px; margin: 0 auto; padding: 0 20px; text-align: center; }
+    .deal-hero .deal-pitch .hero-kicker { margin-top: 0; padding-top: 0; }
+    .deal-hero .deal-pitch .hero-sub { max-width: 34em; margin-left: auto; margin-right: auto; }
+    .deal-hero .survey-sec { position: relative; z-index: 1; background: transparent; padding-top: var(--deal-gap); padding-bottom: 56px; }
+    /* phones: let the card shadow run past the hero instead of being cut at its edge. Desktop: 80px of room inside the
+       (clipping) hero lets the shadow fade out fully; there the overflow route left a faint band. Both checked 2026-10-09. */
+    @media (max-width: 699px) { .hero.deal-hero { overflow: visible; } }
+    @media (min-width: 700px) { .deal-hero .survey-sec { padding-bottom: 80px; } }
+    /* the hero clips overflow, so the card's deep shadow (30px offset, 64px blur) needs room inside the hero or it is cut
+       off in a hard line (John 2026-10-09). That room IS the card-to-FAQ gap: the FAQ adds no top padding of its own. */
+    /* the hero's tint and grain must reach pure white by its bottom edge, or the white FAQ below meets it in a visible line
+       (the card shadow spills across that edge). Same lavender washes as .hero, minus the green glow at the bottom. */
+    .hero.deal-hero { background:
+        radial-gradient(880px 560px at 84% -14%, rgba(157,170,242,0.46) 0%, rgba(157,170,242,0) 62%),
+        radial-gradient(720px 520px at -10% 4%,  rgba(157,170,242,0.30) 0%, rgba(157,170,242,0) 58%),
+        linear-gradient(180deg, #f6f6fd 0%, #fafaff 50%, #ffffff 82%); }
+    .hero.deal-hero::before { -webkit-mask-image: linear-gradient(to bottom, #000 45%, transparent 85%); mask-image: linear-gradient(to bottom, #000 45%, transparent 85%); }
+    /* (2026-10-12) the Dallas page's steps + value stack sit between the form and the FAQ: the steps start one normal
+       section-gap below the card (the card's own 56/80px + 8px), and the FAQ keeps the tight gap down to the reviews */
+    .deal-hero + .sec.steps { padding-top: 8px; }
+    .deal-faq.sec { padding-bottom: var(--deal-gap); }
+    /* FAQ -> reviews: the background changes there, so --deal-gap on each side of the color change (John: no big gaps) */
+    #reviews.sec { padding-top: var(--deal-gap); }
+    .deal-faq .faq-item:last-child { margin-bottom: 0; }   /* its 12px margin would add to the gap */
+    @media (min-width: 700px) { .deal-hero .deal-pitch { padding: 0 24px; } } 
+    /* the Dallas page's hero copy (styled text, not a heading: the deal title is the page's h1) */
+    .deal-pitch .deal-pitch__title { color: var(--navy); font-family: 'DM Serif Display', Georgia, serif; font-size: clamp(2.3rem, 9.5vw, 3.6rem); line-height: 1.06; letter-spacing: -0.03em; margin: 0 0 12px; }
+    .deal-pitch .deal-pitch__title em { font-style: normal; color: inherit; }
+    .deal-pitch .deal-pitch__title .h1-beat { display: inline-block; margin-top: 0.14em; font-style: italic; color: #4A55B8; }
+    .deal-pitch .hero-sub { margin-bottom: 0; }
+    /* phones only: "Up to $250 cash back." on its own line, like the closing CTA on the other pages (John 2026-10-12) */
+    @media (min-width: 700px) { .br-phone { display: none; } }
+    @media (min-width: 1000px) { .deal-pitch .deal-pitch__title { font-size: clamp(2.8rem, 4.4vw, 3.8rem); } }
+  </style>
+  <meta property="og:title" content="Watterscape Urban Residential | Deal D603 | Apartment Agents" />
+  <meta property="og:description" content="From $1,249/mo. Up to 10 weeks free rent. Get today's pricing and the special at Watterscape Urban Residential in Allen, plus other apartments you'll love. Free, from a licensed Dallas apartment locator." />
+  <meta property="og:image" content="https://jzzqtnacbwhyatozphla.supabase.co/storage/v1/object/public/property-photos/deal-reels/D603.jpg" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preload" as="image" href="https://jzzqtnacbwhyatozphla.supabase.co/storage/v1/object/public/property-photos/deal-reels/D603.jpg" />
+  <style>
+    /* ════════════════════════════════════════════════════════════════════════
+       DEAL PAGE (tools/deal-pages). Inherits every token and component from the
+       deal form page's stylesheet above; this block only adds the deal sections.
+       Mobile first: everything below is the 390px layout until the breakpoints.
+       ════════════════════════════════════════════════════════════════════════ */
+    .dl-hero-wrap { padding: 20px 0 0; }
+    .dl-hero { position: relative; z-index: 2; max-width: 1180px; margin: 0 auto; padding: 4px 20px 8px; display: grid; grid-template-columns: 1fr; gap: 22px; }
+    .dl-copy { min-width: 0; }
+    .dl-hero h1 { font-size: clamp(2.3rem, 9.5vw, 3.9rem); line-height: 1.04; margin: 0 0 10px; text-wrap: balance; }
+    .dl-dot { margin: 0 4px; color: rgba(76,107,34,0.5); }
+    .dl-hook { font-size: 1.15rem; margin: 0 0 18px; color: var(--ink-soft); max-width: 36ch; }
+
+    /* today's numbers: a quiet white card so the price reads as data, not as a shout */
+    .dl-price-card {
+      background: rgba(255,255,255,0.92); border: 1px solid rgba(157,170,242,0.6); border-radius: 18px;
+      padding: 14px 16px 12px; margin: 0 0 18px; max-width: 520px;
+      box-shadow: inset 0 1px 0 #fff, 0 1px 2px rgba(15,19,56,0.05), 0 10px 24px rgba(90,104,190,0.14);
+      backdrop-filter: blur(4px);
+    }
+    .dl-price-main { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+    .dl-price-main[hidden] { display: none; }
+    .dl-price-label { font-size: 0.78rem; font-weight: 800; letter-spacing: 0.13em; text-transform: uppercase; color: #5f6cbb; }
+    .dl-price { font-family: 'DM Serif Display', Georgia, serif; font-size: 2.6rem; line-height: 1; color: var(--navy); letter-spacing: -0.02em; }
+    .dl-price-per { font-weight: 700; color: var(--ink-mute); font-size: 1rem; }
+    .dl-beds { margin: 6px 0 0; font-size: 0.95rem; font-weight: 600; color: var(--ink-soft); line-height: 1.45; }
+    .dl-beds[hidden] { display: none; }
+    .dl-special {
+      display: inline-flex; align-items: center; gap: 8px; margin: 10px 0 0; padding: 7px 12px 7px 11px;
+      background: rgba(174,205,129,0.32); color: #35511a; border-radius: 999px; font-weight: 700; font-size: 0.95rem; line-height: 1.3;
+      border: 1px solid rgba(76,107,34,0.18);
+    }
+    .dl-special[hidden] { display: none; }
+    .dl-special i { font-size: 0.8rem; color: #4C6B22; }
+    .dl-checked { margin: 8px 0 0; font-size: 0.8rem; font-weight: 600; color: var(--ink-mute); }
+    .dl-checked:empty { display: none; }
+    .dl-cta .form-submit { width: 100%; display: inline-flex; align-items: center; justify-content: center; white-space: nowrap; }
+    .dl-cta .form-micro { text-align: left; max-width: 44ch; }
+
+    /* the reel: a portrait card with layered, lavender-tinted depth */
+    .dl-media { display: flex; justify-content: center; }
+    .dl-reel { position: relative; margin: 0; width: min(100%, 280px); }
+    .dl-video {
+      display: block; width: 100%; aspect-ratio: 9 / 16; object-fit: cover; background: #0F1338;
+      border-radius: 26px; border: 1px solid rgba(15,19,56,0.12);
+      box-shadow: 0 2px 6px rgba(15,19,56,0.10), 0 18px 40px -10px rgba(15,19,56,0.35), 0 50px 90px -30px rgba(48,58,140,0.45);
+      cursor: pointer;
+    }
+    .dl-sound {
+      position: absolute; left: 12px; bottom: 44px; display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(15,19,56,0.78); color: #fff; border: 1px solid rgba(255,255,255,0.22); border-radius: 999px;
+      padding: 8px 13px; font: 700 0.82rem 'DM Sans', system-ui, sans-serif; cursor: pointer; backdrop-filter: blur(6px);
+      transition: transform 0.15s cubic-bezier(.34,1.56,.64,1), opacity 0.2s ease;
+    }
+    .dl-sound:hover { transform: translateY(-1px); }
+    .dl-sound:active { transform: scale(0.97); }
+    .dl-sound:focus-visible { outline: 3px solid var(--lav); outline-offset: 2px; }
+    .dl-sound.is-on { background: rgba(174,205,129,0.95); color: var(--navy); border-color: rgba(76,107,34,0.3); }
+    .dl-reel-cap { margin: 10px 0 0; text-align: center; font-size: 0.8rem; font-weight: 600; color: var(--ink-mute); }
+
+    /* available right now */
+    .dl-plans { list-style: none; margin: 0; padding: 0; }
+    .dl-plan-group { font-size: 0.78rem; font-weight: 800; letter-spacing: 0.13em; text-transform: uppercase; color: #5f6cbb; margin: 22px 0 8px; }
+    .dl-plan-group:first-child { margin-top: 0; }
+    .dl-plan {
+      display: grid; grid-template-columns: 1fr auto; grid-template-areas: 'spec rent' 'when rent'; align-items: center; column-gap: 12px;
+      background: #fff; border: 1px solid rgba(15,19,56,0.08); border-radius: 14px; padding: 12px 14px; margin: 0 0 8px;
+      box-shadow: var(--sh-base);
+    }
+    .dl-plan-spec { grid-area: spec; font-weight: 700; color: var(--navy); font-size: 1rem; line-height: 1.3; }
+    .dl-plan-when { grid-area: when; font-size: 0.85rem; font-weight: 600; color: var(--ink-mute); margin-top: 2px; }
+    .dl-plan-when.is-now { color: #4C6B22; }
+    .dl-plan-rent { grid-area: rent; font-family: 'DM Serif Display', Georgia, serif; font-size: 1.45rem; color: var(--navy); white-space: nowrap; text-align: right; }
+    .dl-plan-rent small { font-family: 'DM Sans', system-ui, sans-serif; font-size: 0.78rem; font-weight: 600; color: var(--ink-mute); margin-left: 2px; }
+    .dl-plan-rent--ask { font-family: 'DM Sans', system-ui, sans-serif; font-size: 0.85rem; font-weight: 700; color: #5f6cbb; }
+    .dl-plans-more { margin: 10px 0 0; font-size: 0.92rem; font-weight: 600; color: var(--ink-soft); }
+    .dl-plans-more[hidden] { display: none; }
+    .dl-fine { font-size: 0.86rem; color: var(--ink-mute); line-height: 1.6; margin: 14px 0 0; }
+    .dl-fine:empty { display: none; }
+
+    /* inside and around */
+    .dl-desc { font-size: 1.05rem; line-height: 1.75; color: var(--ink-soft); margin: 0; }
+    .dl-feats { list-style: none; margin: 18px 0 0; padding: 0; display: flex; flex-direction: row; flex-wrap: wrap; gap: 8px; }
+    .dl-feats li { display: inline-block; margin: 0; }
+    .dl-feats li {
+      background: #fff; border: 1px solid rgba(157,170,242,0.55); color: var(--navy); border-radius: 999px;
+      padding: 6px 11px; font-size: 0.82rem; font-weight: 600; line-height: 1.3; box-shadow: var(--sh-base);
+    }
+    .dl-gallery-wrap { margin-top: 28px; }
+    .dl-gallery-wrap[hidden] { display: none; }
+    .dl-gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .dl-shot { position: relative; margin: 0; aspect-ratio: 4 / 3; border-radius: 16px; overflow: hidden; background: var(--navy); box-shadow: var(--sh-elev); }
+    .dl-shot img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .dl-shot::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(15,19,56,0.35), rgba(15,19,56,0) 45%); pointer-events: none; }
+
+    /* phone sticky bar: lives off-screen until the runtime turns it on */
+    .dl-sticky {
+      position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 60;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      background: rgba(15,19,56,0.96); color: #fff; border-radius: 999px; padding: 8px 8px 8px 18px;
+      text-decoration: none; box-shadow: var(--sh-float);
+      transform: translateY(120%); opacity: 0; transition: transform 0.3s cubic-bezier(.22,1,.36,1), opacity 0.25s ease;
+      pointer-events: none;
+    }
+    .dl-sticky.is-on { transform: translateY(0); opacity: 1; pointer-events: auto; }
+    .dl-sticky:focus-visible { outline: 3px solid var(--lav); outline-offset: 3px; }
+    .dl-sticky-price { font-size: 0.88rem; font-weight: 700; line-height: 1.25; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .dl-sticky-btn { flex-shrink: 0; display: inline-flex; align-items: center; background: var(--btn); color: #fff; border-radius: 999px; padding: 10px 16px; font-weight: 800; font-size: 0.9rem; }
+    .dl-sticky:active .dl-sticky-btn { transform: scale(0.97); }
+
+    @media (min-width: 640px) {
+      .dl-cta .form-submit { width: auto; }
+      .dl-gallery { grid-template-columns: repeat(4, 1fr); }
+      .dl-plan { grid-template-columns: 1fr auto auto; grid-template-areas: 'spec when rent'; }
+      .dl-plan-when { margin-top: 0; min-width: 130px; text-align: right; }
+    }
+    @media (min-width: 900px) {
+      .dl-hero-wrap { padding-top: 34px; }
+      .dl-hero { grid-template-columns: minmax(0, 1.15fr) minmax(300px, 0.85fr); gap: 40px; align-items: start; padding-bottom: 20px; }
+      .dl-hero h1 { font-size: clamp(3rem, 4.4vw, 4.2rem); }
+      .dl-media { justify-content: flex-end; }
+      .dl-reel { width: 340px; }
+      .dl-sticky { display: none; }
+    }
+  </style>
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════ NAV ══════════════════════════════ -->
+  <nav style="background:#fff; border-bottom:1px solid rgba(0,0,0,0.08);" class="fixed top-0 left-0 right-0 z-50 w-full">
+    <div class="max-w-7xl mx-auto px-5 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <button class="min-[1100px]:hidden text-[#0F1338] text-2xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#9DAAF2]" style="min-width:44px; min-height:44px;" onclick="toggleMobileMenu()" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">&#9776;</button>
+        <a href="index.html" class="flex items-center gap-2" style="text-decoration:none;">
+          <img src="brand_assets/apartment_agents_logo.png" alt="Apartment Agents" class="nav-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'" />
+          <span style="display:none; color:#0F1338; font-weight:900; font-size:1.05rem; align-items:center; gap:1px;">
+            Apartment<span style="color:#9DAAF2;">Agents</span>
+          </span>
+        </a>
+      </div>
+      <a href="#survey" class="min-[1100px]:hidden btn-coral nav-cta-mobile font-bold">Get Matches <svg xmlns="http://www.w3.org/2000/svg" viewBox="7 4 9 16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="width:0.525em; height:1.05em; margin-left:4px;"><polyline points="9 18 15 12 9 6"></polyline></svg></a>
+      <div class="hidden min-[1100px]:flex items-center gap-6">
+        <a href="how-it-works.html" class="nav-link">How It Works</a>
+        <a href="rewards.html" class="nav-link">Up to $250 Cash Back</a>
+        <a href="mover-quotes.html" class="nav-link">Moving Quotes</a>
+        <a href="claim-reward.html" class="nav-link">Claim Your Reward</a>
+        <a href="#survey" class="btn-primary nav-cta-desktop px-5 text-sm">Get My Free Matches <svg xmlns="http://www.w3.org/2000/svg" viewBox="7 4 9 16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="width:0.525em; height:1.05em;"><polyline points="9 18 15 12 9 6"></polyline></svg></a>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden min-[1100px]:hidden bg-white border-t border-black/10 px-5 py-4 flex flex-col gap-3">
+      <a href="how-it-works.html" class="nav-link" style="padding:12px 0;" onclick="toggleMobileMenu()">How It Works</a>
+      <a href="rewards.html" class="nav-link" style="padding:12px 0;" onclick="toggleMobileMenu()">Up to $250 Cash Back</a>
+      <a href="mover-quotes.html" class="nav-link" style="padding:12px 0;" onclick="toggleMobileMenu()">Moving Quotes</a>
+      <a href="claim-reward.html" class="nav-link" style="padding:12px 0;" onclick="toggleMobileMenu()">Claim Your Reward</a>
+      <!-- Phone stays a small quiet link, never a primary CTA (agent coverage is thin until the AI receptionist ships). -->
+      <a href="tel:+19729937300" class="nav-link" style="padding:12px 0; color:#7A7A7A; font-weight:600;" onclick="toggleMobileMenu()">(972) 993-7300</a>
+      <a href="#survey" class="btn-primary px-5 text-sm text-center mt-1" style="text-decoration:none; border-radius:999px; min-height:48px; display:inline-flex; align-items:center; justify-content:center;" onclick="toggleMobileMenu()">Get My Free Matches</a>
+    </div>
+  </nav>
+
+  <!-- ══════════════════ 1 · THE DEAL (hero) ══════════════════
+       One property, the one the renter commented on. Name, the reel's own hook line, today's
+       starting rent and special (live from the agent center, snapshot baked in as the fallback),
+       and the reel itself. Everything below the form is the same trust material as the deal form. -->
+  <div class="hero deal-hero dl-hero-wrap">
+    <section class="dl-hero" aria-labelledby="dl-title">
+      <div class="dl-copy">
+        <p class="hero-kicker">Deal D603 <span class="dl-dot" aria-hidden="true">·</span> Allen, TX</p>
+        <h1 id="dl-title">Watterscape Urban Residential</h1>
+        <p class="hero-sub dl-hook">If you are hunting for a luxury apartment in Allen, this one deserves a spot on your list.</p>
+
+        <div class="dl-price-card" id="dl-price-card">
+          <div class="dl-price-main" data-dl="price-main">
+            <span class="dl-price-label">Starting at</span>
+            <span class="dl-price" data-dl="price">—</span>
+            <span class="dl-price-per">/mo</span>
+          </div>
+          <p class="dl-beds" data-dl="beds"></p>
+          <p class="dl-special" data-dl="special" hidden><i class="fa-solid fa-tag" aria-hidden="true"></i> <span data-dl="special-text"></span></p>
+          <p class="dl-checked" data-dl="checked"></p>
+        </div>
+
+        <div class="hero-cta dl-cta">
+          <a href="#survey" class="btn-primary form-submit dl-btn">Get the details on this deal <svg xmlns="http://www.w3.org/2000/svg" viewBox="7 4 9 16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="width:0.525em; height:1.05em; margin-left:6px;"><polyline points="9 18 15 12 9 6"></polyline></svg></a>
+          <p class="form-micro">Free. No obligation. A licensed local agent sends you today's pricing, the special, and other apartments you'll love.</p>
+        </div>
+      </div>
+
+      <div class="dl-media">
+        <figure class="dl-reel">
+          <video id="dl-video" class="dl-video" playsinline muted autoplay loop preload="metadata" poster="https://jzzqtnacbwhyatozphla.supabase.co/storage/v1/object/public/property-photos/deal-reels/D603.jpg" aria-label="Video tour of Watterscape Urban Residential">
+            <source src="https://jzzqtnacbwhyatozphla.supabase.co/storage/v1/object/public/property-photos/deal-reels/D603.mp4" type="video/mp4" />
+          </video>
+          <button type="button" class="dl-sound" id="dl-sound" aria-pressed="false" aria-label="Turn sound on">
+            <i class="fa-solid fa-volume-xmark" aria-hidden="true"></i><span>Tap for sound</span>
+          </button>
+          <figcaption class="dl-reel-cap">Deal D603 · as seen on our Instagram</figcaption>
+        </figure>
+      </div>
+    </section>
+
+  <!-- ══════════════════ 2 · THE FORM ══════════════════
+       The GHL survey "Main Website Form" (HTXW30b5cVIQacSCY73c). Its hidden fields read utm_* and deal_id
+       from the query string; this page always adds deal_id=D603 (and utm_term) so a plain link still
+       tags the lead with the deal. The survey routes good-budget and low-budget leads to their own
+       thank-you pages itself. -->
+  <section class="survey-sec" id="survey">
+    <div class="wrap-narrow">
+      <div class="form-card form-card--light survey-card">
+        <h2 class="form-card__title" id="deal-title">Let's get you more information on <span class="deal-label">Watterscape Urban Residential</span> and other apartments you'll love.</h2>
+        <div class="survey-frame">
+          <iframe
+            data-src="https://api.leadconnectorhq.com/widget/survey/HTXW30b5cVIQacSCY73c"
+            style="border:none; width:100%; min-height:420px;"
+            scrolling="no"
+            id="HTXW30b5cVIQacSCY73c"
+            title="Apartment search sign-up form"></iframe>
+        </div>
+        <p class="form-micro">No cost, no obligation, no spam.</p>
+      </div>
+    </div>
+  </section>
+  </div><!-- /.deal-hero -->
+
+  <!-- ══════════════════ 3 · AVAILABLE RIGHT NOW ══════════════════ -->
+  <section class="sec dl-avail" id="available" style="background:#fff;">
+    <div class="wrap-narrow">
+      <div class="section-badge">Available right now</div>
+      <h2>What's open at Watterscape Urban Residential</h2>
+      <p class="lede" data-dl="avail-lede">Each floor plan at its lowest-priced available home. Base rent, before the special.</p>
+      <ol class="dl-plans" data-dl="plans" aria-live="polite"></ol>
+      <p class="dl-plans-more" data-dl="plans-more" hidden></p>
+      <p class="dl-fine" data-dl="fees"></p>
+      <p class="dl-fine">Pricing comes from the community and changes daily. Your agent confirms the exact rent, lease terms and special for the home you want before you apply.</p>
+    </div>
+  </section>
+
+  <!-- ══════════════════ 4 · INSIDE AND AROUND ══════════════════ -->
+  <section class="sec dl-about" id="about" style="background:var(--paper-2);">
+    <div class="wrap-narrow">
+      <div class="section-badge">Inside and around</div>
+      <h2>Why this one made our list</h2>
+      <p class="dl-desc">Opened in 2023, Interiors feature macadamia-stained wood-plank flooring, quartz countertops, stainless steel Energy Star Whirlpool appliances, front-loading washer and dryer in all homes, smart technology for keyless access and thermostats, walk-in closets with custom shelving, and 9 to 10-foot ceilings. Rain showers and private balconies or patios are available in select floor plans. Community amenities include a resort-style pool with tanning area, a wellness center with state-of-the-art fitness equipment, a resident clubroom with teaching kitchen, a coworking lounge, a game room with pool table and arcade, a fire pit lounge and BBQ courtyard, a luxury dog run with premium pet wash station, 24/7 concierge, and electric car charging stations.</p>
+      <p class="dl-fine" data-dl="address"></p>
+      <ul class="dl-feats" data-dl="features"></ul>
+    </div>
+    <div class="wrap dl-gallery-wrap" data-dl="gallery-wrap" hidden>
+      <div class="dl-gallery" data-dl="gallery"></div>
+    </div>
+  </section>
+
+  <section class="sec steps" id="how-it-works" style="background:#fff;">
+    <div class="wrap steps-grid">
+
+      <!-- the heading shows from the start (no fade-in), so the space under a form never looks empty on phones (John 2026-10-12) -->
+      <div class="steps-head">
+        <div class="section-badge">Simple process</div>
+        <h2>Three steps. That's the whole thing.</h2>
+        <p class="lede">No hidden fees, no contract, no obligation to tour anything you don't like.</p>
+      </div>
+
+      <div>
+        <ol class="st-list" id="stepsList">
+          <span class="st-track" aria-hidden="true"></span>
+          <span class="st-fill" aria-hidden="true"></span>
+
+          <li class="st-step st-in">
+            <div class="st-num" aria-hidden="true"><span class="st-num--dim">1</span><span class="st-num--on">1</span></div>
+            <span class="st-dot" aria-hidden="true"></span>
+            <div class="st-body">
+              <h3>Tell us what you're looking for</h3>
+              <p>Where you want to live, your budget, your move-in date and your must-haves. A quick call or text, not a twenty-question form.</p>
+            </div>
+          </li>
+          <li class="st-step st-in" data-st-delay="1">
+            <div class="st-num" aria-hidden="true"><span class="st-num--dim">2</span><span class="st-num--on">2</span></div>
+            <span class="st-dot" aria-hidden="true"></span>
+            <div class="st-body">
+              <h3>We send the right matches</h3>
+              <p>Your licensed apartment expert scours the market for the best-priced floor plans and move-in specials, then sends you the ones that fit, with our top picks up front.</p>
+            </div>
+          </li>
+          <li class="st-step st-in" data-st-delay="2">
+            <div class="st-num" aria-hidden="true"><span class="st-num--dim">3</span><span class="st-num--on">3</span></div>
+            <span class="st-dot" aria-hidden="true"></span>
+            <div class="st-body">
+              <h3>Tour your favorites and get up to $250 on us</h3>
+              <p>Visit the apartments whenever it suits you: no agent tagging along, no schedules to coordinate. List <strong>Apartment Agents</strong> on your guest card and application as how you learned about their property, tell us where you leased, and we&rsquo;ll get your reward started.</p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="st-catch st-in">
+          <h3>So what's the catch?</h3>
+          <p>There isn't one, but there is a reason. Apartment communities set aside a marketing budget to fill their units, and they only pay us when someone we refer signs a lease. You get a great new apartment, the property gets a new resident, and your apartment expert gets paid for making the match. Everybody wins.</p>
+          <p>Using us never costs you a dollar more. What it gets you is people who track this market every day, who know which communities are running the best move-in specials right now and which ones fit what you're after, plus up to $250 to offset some of your moving costs. <a href="rewards.html" class="inline-link">Learn more</a>.</p>
+        </div>
+        <!-- Phones and tablets: the section's button sits here, after the catch. Desktop keeps it in the head column. -->
+      </div>
+
+    </div>
+  </section>
+  <script>
+    /* Three steps: the track fills with the page scroll and each numeral lights as the fill reaches it;
+       entry reveals fire once. rAF-driven, passive listeners, transform/opacity only. Never throws. */
+    (function () {
+      try {
+        var sec = document.getElementById('how-it-works');
+        var list = document.getElementById('stepsList');
+        if (!sec || !list || !window.requestAnimationFrame) return;
+        var steps = [].slice.call(list.querySelectorAll('.st-step'));
+        var rm = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : { matches: false };
+        var top = 0, height = 1, marks = [], lastP = -1, running = false;
+
+        function measure() {
+          var r = list.getBoundingClientRect();
+          top = r.top + window.scrollY + 14; height = Math.max(1, r.height - 28);
+          marks = steps.map(function (el) { return el.getBoundingClientRect().top + window.scrollY + 26; });
+        }
+        function frame() {
+          running = false;
+          if (rm.matches) return;
+          var line = window.scrollY + window.innerHeight * 0.62;   /* the fill reaches a step when that step crosses 62% of the viewport */
+          var p = Math.min(Math.max((line - top) / height, 0), 1);
+          if (Math.abs(p - lastP) > 0.0005) { lastP = p; sec.style.setProperty('--st-p', p.toFixed(4)); }
+          for (var i = 0; i < steps.length; i++) {
+            var on = line >= marks[i];
+            if (on !== steps[i].classList.contains('is-on')) steps[i].classList.toggle('is-on', on);
+          }
+        }
+        function kick() { if (!running) { running = true; window.requestAnimationFrame(frame); } }
+
+        /* entry reveals, once, when 12% inside the viewport */
+        var ins = [].slice.call(sec.querySelectorAll('.st-in'));
+        if (rm.matches || !('IntersectionObserver' in window)) {
+          ins.forEach(function (el) { el.classList.add('is-in'); });
+        } else {
+          var io = new IntersectionObserver(function (entries) {
+            entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } });
+          }, { rootMargin: '0px 0px -12% 0px', threshold: 0.05 });
+          ins.forEach(function (el) { io.observe(el); });
+        }
+
+        window.addEventListener('scroll', kick, { passive: true });
+        window.addEventListener('resize', function () { measure(); lastP = -1; kick(); }, { passive: true });
+        window.addEventListener('load', function () { measure(); lastP = -1; kick(); });
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { measure(); lastP = -1; kick(); });
+        measure(); kick();
+      } catch (e) { /* the section still reads as a static list */ }
+    })();
+  </script>
+
+  <div class="rule"></div>
+
+  <script>document.documentElement.className += ' js';</script>
+
+<!-- Deal form page: Straight answers FAQ + Why trust us reviews (John 2026-10-09).
+     A standalone copy taken from dallas-apartments-new.html on 2026-10-09. It no longer updates itself: when John
+     changes a question or a review, apply the change on BOTH pages. The reviews are real Google reviews: never reword them. -->
+    <!-- ═══════════ 4 · OBJECTIONS / STRAIGHT ANSWERS (must precede reviews) ═══════════ -->
+  <section class="sec deal-faq" style="background:#fff;">
+    <div class="wrap-narrow">
+      <div class="section-badge">Straight answers</div>
+      <h2>The questions everyone asks.</h2>
+      <p class="lede" style="margin-bottom:var(--s4);">Short versions, no fine-print games.</p>
+
+      <div class="faq-item">
+        <button class="faq-btn" type="button" aria-expanded="false" onclick="toggleFaq(this)">
+          <span>I can find an apartment myself. Why use you?</span>
+          <span class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="100%" height="100%"><polyline points="6 9 12 15 18 9"/></svg></span>
+        </button>
+        <div class="faq-content"><div class="faq-content-inner">
+          <p>You can, and plenty of people do. The difference is what it costs you. The rent is identical either way. Communities don't give you a better price for going direct, so doing it alone means the same apartment, at the same price, minus up to $250.</p>
+          <p>You'd also be doing the part that takes the longest: mindlessly scrolling listing sites, navigating fake listings, and leaving voicemails at leasing offices that never get returned. Then guessing at everything a listing never tells you. Which buildings get noise complaints from residents or the bars next door. Which ones have maintenance problems. What a block actually feels like at night. And after all that, you're still chasing down mover quotes and setting up your utilities yourself.</p>
+        </div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" type="button" aria-expanded="false" onclick="toggleFaq(this)">
+          <span>Is it really free? What's the catch?</span>
+          <span class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="100%" height="100%"><polyline points="6 9 12 15 18 9"/></svg></span>
+        </button>
+        <div class="faq-content"><div class="faq-content-inner">
+          There's no catch, but there is a reason. Communities set aside a marketing budget to fill their units and pay us a referral fee only when someone we refer signs a lease. You never pay us anything, and your rent isn't a dollar higher for using us.
+        </div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" type="button" aria-expanded="false" onclick="toggleFaq(this)">
+          <span>Do you just send me wherever pays you the most?</span>
+          <span class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="100%" height="100%"><polyline points="6 9 12 15 18 9"/></svg></span>
+        </button>
+        <div class="faq-content"><div class="faq-content-inner">
+          Straight answer: we only work with communities that pay a referral fee. That's what makes this free for you. But we're not paid unless you actually sign a lease, so sending you somewhere that doesn't fit what you asked for gets us nothing. A large share of our business comes from repeat clients and referrals, so a bad recommendation costs us far more than a bigger fee is ever worth.
+        </div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" type="button" aria-expanded="false" onclick="toggleFaq(this)">
+          <span>If I'm applying with a roommate or partner, does everyone need to list you?</span>
+          <span class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="100%" height="100%"><polyline points="6 9 12 15 18 9"/></svg></span>
+        </button>
+        <div class="faq-content"><div class="faq-content-inner">
+          Yes, and this one trips people up. A community can only pay one locator per lease. If one applicant lists Apartment Agents and another lists a different company or referral source, it can cancel the referral out entirely and the reward disappears for everyone on the lease.
+        </div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" type="button" aria-expanded="false" onclick="toggleFaq(this)">
+          <span>Can I still use you if I've already started looking?</span>
+          <span class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="100%" height="100%"><polyline points="6 9 12 15 18 9"/></svg></span>
+        </button>
+        <div class="faq-content"><div class="faq-content-inner">
+          Yes, and most people have already started looking by the time they find us. The main thing that gets in the way is if you've already toured or listed someone else as your referral source at a community. Tell us where you've been and we'll sort out quickly what still works.
+        </div></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════ 5 · WALL OF REVIEWS ══════════════════════════
+       Every card below is a REAL published Google review, copied verbatim from
+       index.html. Do not edit, reword, shorten or invent one. New reviews come
+       from the live Google Business profile only.
+       ═══════════════════════════════════════════════════════════════════════════ -->
+  <section class="sec" id="reviews" style="background:var(--paper-2);">
+    <div class="wrap">
+      <div class="section-badge">Why trust us</div>
+      <h2>Saving Dallas renters money since 2003.</h2>
+      <p class="lede" style="max-width:620px;">We're a licensed Texas brokerage that <strong>focuses 100% on apartment rentals</strong>, not home sales, so every bit of our expertise goes into getting you the right place at the right price.</p>
+
+      <div class="reviews-wall">
+
+        <!-- 1: Amanda E. -->
+        <div class="tcard">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"Paige was awesome in helping my boyfriend and me find somewhere to live. She listened to our needs and did everything she could to make sure they were met."</p>
+          <div style="display:flex; align-items:center; gap:12px;">
+            <div class="tavatar" style="background:#9DAAF2; color:#fff;" aria-hidden="true">AE</div>
+            <div class="tname">Amanda E.</div>
+          </div>
+        </div>
+
+        <!-- 2: Lx -->
+        <div class="tcard">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"I worked with Jeff A., he made the experience painless, he provided great options based on what I told him I was looking for. Very efficient, and anytime I emailed questions or concerns he responded in a timely manner. I would work with Jeff again and I would recommend him. Thanks Jeff!"</p>
+          <div style="display:flex; align-items:center; gap:12px;">
+            <div class="tavatar" style="background:#AECD81; color:#0F1338;" aria-hidden="true">L</div>
+            <div class="tname">Lx</div>
+          </div>
+        </div>
+
+        <!-- 3: Jordyn S. -->
+        <div class="tcard">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"After many failed attempts at moving the last two years, I finally decided to look into help from an apartment locator. I worked with 4 people from different companies this time around, and Sydney at Apartment Agents was by far the best! I'm a very particular person when it comes to where I live, and Sydney was very understanding and worked tirelessly to help find my dream apartment. She sent me a list of available units with all the specs, and even set up tours for me to attend. After just 2 weeks of searching I signed a lease for an apartment that had pretty much all of my wants &amp; needs for an amazing price! I even got a rebate! I would recommend Apartment Agents (specifically Sydney Jepson) to everyone I know looking for a new place!"</p>
+          <div style="display:flex; align-items:center; gap:12px;">
+            <div class="tavatar" style="background:#F5736C; color:#fff;" aria-hidden="true">JS</div>
+            <div class="tname">Jordyn S.</div>
+          </div>
+        </div>
+
+        <!-- 4: Ally C. -->
+        <div class="tcard">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"I'm moving cross country to Texas. I was getting so distraught and nervous because I didn't know what location I should move to and I couldn't find an apartment that fit all my needs. I found Alex and his company on Google and after 30 minutes from contacting him, he found me the perfect location and place. Before you exhaust yourself with endless searches, I recommend 100% you contact Alex first!"</p>
+          <div style="display:flex; align-items:center; gap:12px;">
+            <div class="tavatar" style="background:#FFD67B; color:#0F1338;" aria-hidden="true">AC</div>
+            <div class="tname">Ally C.</div>
+          </div>
+        </div>
+
+        <!-- 5: Sam Z. -->
+        <div class="tcard">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"No money? No problem! A friend of mine recommended this service to me when I said I was moving into town, and this made it incredibly easy to find a quality apartment and move in without any hassle. I would recommend SIX stars if I could! Thank you Ms. Cindy!"</p>
+          <div style="display:flex; align-items:center; gap:12px;">
+            <div class="tavatar" style="background:#9DAAF2; color:#fff;" aria-hidden="true">SZ</div>
+            <div class="tname">Sam Z.</div>
+          </div>
+        </div>
+
+        <!-- 6: Isaac Z. -->
+        <div class="tcard">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"Sydney was the apartment realtor who helped me relocate to Dallas. She was extremely helpful in locating an apartment that best fit my requirements. I am honestly more than satisfied with the choice she provided as my new apartment. I would definitely recommend Apartment Agents for their services and their realtors like Sydney!"</p>
+          <div style="display:flex; align-items:center; gap:12px;">
+            <div class="tavatar" style="background:#AECD81; color:#0F1338;" aria-hidden="true">IZ</div>
+            <div class="tname">Isaac Z.</div>
+          </div>
+        </div>
+
+        <!-- 7: Annie B. -->
+        <div class="tcard">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"When I found out I had to find a place to move on such short notice (2 weeks!) I was overwhelmed. I needed private garage parking and a yard and it's nearly impossible to sort through apartment websites looking for those 'must-haves'. Paige reached out to me and made it happen! She worked hard to find me multiple options and I settled on a place that was brand new, had everything I wanted (and more!), great move-in specials, and most importantly, felt like home. I was able to move-in just 4 days after viewing the property. I could not have done it without Paige!"</p>
+          <div style="display:flex; align-items:center; gap:12px;">
+            <div class="tavatar" style="background:#F5736C; color:#fff;" aria-hidden="true">AB</div>
+            <div class="tname">Annie B.</div>
+          </div>
+        </div>
+
+        <!-- 8: Trey M. -->
+        <div class="tcard">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"Paige Prestwood is absolutely amazing. I started a search over a year ago and then decided to stay put. She not only kept in touch with me, but was extremely professional and ultimately found me the perfect place well within my budget. Thanks so much Paige! I'll be sending friends and family your way."</p>
+          <div style="display:flex; align-items:center; gap:12px;">
+            <div class="tavatar" style="background:#9DAAF2; color:#fff;" aria-hidden="true">TM</div>
+            <div class="tname">Trey M.</div>
+          </div>
+        </div>
+
+        <!-- 9: Blaine S. -->
+        <div class="tcard">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"Paige is incredible. Trust me when I tell you she is the one you want to work with. Went above and beyond to find me the perfect place. If you do only one thing, ask for Paige. She rocks."</p>
+          <div style="display:flex; align-items:center; gap:12px;">
+            <div class="tavatar" style="background:#AECD81; color:#0F1338;" aria-hidden="true">BS</div>
+            <div class="tname">Blaine S.</div>
+          </div>
+        </div>
+
+        <!-- 10: Jessica S. -->
+        <div class="tcard">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"I have used Shannon with Apartment Agents now twice to find my perfect home. She's delivered in spades both times and I cannot more highly recommend her and Apartment Agents as a whole."</p>
+          <div style="display:flex; align-items:center; gap:12px;">
+            <div class="tavatar" style="background:#FFD67B; color:#0F1338;" aria-hidden="true">JS</div>
+            <div class="tname">Jessica S.</div>
+          </div>
+        </div>
+
+        <!-- 11: J. S. -->
+        <div class="tcard">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"I've been using Shannon as my apartment locator for the past 4 years and she's nothing short of amazing. Always willing to make adjustments for different areas I've been interested in and catering to my requests for amenities. I also never have to wait around for an updated list because she's on top of everything and knows the DFW like the back of her hand. As long as I'm living in apartments, she's my go-to without hesitation!"</p>
+          <div style="display:flex; align-items:center; gap:12px;">
+            <div class="tavatar" style="background:#F5736C; color:#fff;" aria-hidden="true">JS</div>
+            <div class="tname">J. S.</div>
+          </div>
+        </div>
+
+        <!-- 12: Ros M. -->
+        <div class="tcard">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"Kristina was an amazing agent &ndash; she was kind, attentive, listened to my needs and wants, and was able to provide me with several amazing options within my requested price range. She scheduled everything and made the entire process unbelievably easy, and I was able to find and sign a lease at a great apartment within a week of reaching out to Kristina! 10/10"</p>
+          <div style="display:flex; align-items:center; gap:12px;">
+            <div class="tavatar" style="background:#9DAAF2; color:#fff;" aria-hidden="true">RM</div>
+            <div class="tname">Ros M.</div>
+          </div>
+        </div>
+
+        <!-- 13: Dina D. -->
+        <div class="tcard">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"Shannon was great in helping my colleagues and I find accommodation in Dallas. We told her what we were looking for, size, location, amenities, and she very quickly sent us a list of places within our budget and helped set up viewings. Moving to a new place can be very difficult and stressful. Shannon helped ease that stress for us, and we all ended up in a fantastic apartment complex that more than fulfilled all our wish list."</p>
+          <div style="display:flex; align-items:center; gap:12px;">
+            <div class="tavatar" style="background:#AECD81; color:#0F1338;" aria-hidden="true">DD</div>
+            <div class="tname">Dina D.</div>
+          </div>
+        </div>
+
+        <!-- 14: Carline U. -->
+        <div class="tcard">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"Cindy from Apartment Agents was amazing, quick responses and provided a comprehensive list that allowed me to narrow down my options. It is now week 3 in my apartment and I love it more each day. Thanks again, Cindy!"</p>
+          <div style="display:flex; align-items:center; gap:12px;">
+            <div class="tavatar" style="background:#F5736C; color:#fff;" aria-hidden="true">CU</div>
+            <div class="tname">Carline U.</div>
+          </div>
+        </div>
+
+        <!-- 15: John G. -->
+        <div class="tcard">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"I have used this apartment locator service 2x in a row. Kristina C. is so helpful and flexible. I'm very picky with where I live and Kristina definitely catered to that. She helped me look through several apartments across the metroplex and find the right one. She is very communicative and goal-oriented. Thanks for all your help Kristina!"</p>
+          <div style="display:flex; align-items:center; gap:12px;">
+            <div class="tavatar" style="background:#FFD67B; color:#0F1338;" aria-hidden="true">JG</div>
+            <div class="tname">John G.</div>
+          </div>
+        </div>
+
+        <!-- 16: Troy H. -->
+        <div class="tcard">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"Apartment Agents (and Cindy Little in particular) were GREAT to work with, and found me a new apartment (and exactly what I wanted!) that SAME DAY. I sent her a list of 'must haves' and I had several choices in my inbox very quickly. Her first choice for me was the one I ended up choosing after looking at like 5 others. I would highly recommend Cindy and WILL be using her again if the need arises."</p>
+          <div style="display:flex; align-items:center; gap:12px;">
+            <div class="tavatar" style="background:#9DAAF2; color:#fff;" aria-hidden="true">TH</div>
+            <div class="tname">Troy H.</div>
+          </div>
+        </div>
+
+        <!-- 17: Frances F. -->
+        <div class="tcard">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"I've been using Sara Dahlen for a couple of years now for my apartment finding needs and she is amazing!! All you have to do is tell her what you're looking for and she does all the rest. She will find perfect matches all the way up to booking tours for you. Not only does she have a strong work ethic, she is such a joy to get to work with. I highly recommend using Sara for your next move!"</p>
+          <div style="display:flex; align-items:center; gap:12px;">
+            <div class="tavatar" style="background:#AECD81; color:#0F1338;" aria-hidden="true">FF</div>
+            <div class="tname">Frances F.</div>
+          </div>
+        </div>
+
+        <!-- 18: Deja T. -->
+        <div class="tcard">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"Shannon was great. She found my dream apartment! Definitely would recommend her to anyone looking to rent in the DFW."</p>
+          <div style="display:flex; align-items:center; gap:12px;">
+            <div class="tavatar" style="background:#F5736C; color:#fff;" aria-hidden="true">DT</div>
+            <div class="tname">Deja T.</div>
+          </div>
+        </div>
+
+        <!-- 19: Kat P. -->
+        <div class="tcard">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"I had the pleasure of having Kristina helping me with my apartment search. She has been wonderful. She would always respond to my emails within a few minutes and went above and beyond to accommodate my criteria. She would even follow up on properties that matched exactly what I wanted but did not have any availability. Finding a decent apartment in Dallas area is close to impossible and the search can be very frustrating but having someone like Kristina on your side is a tremendous help."</p>
+          <div style="display:flex; align-items:center; gap:12px;">
+            <div class="tavatar" style="background:#9DAAF2; color:#fff;" aria-hidden="true">KP</div>
+            <div class="tname">Kat P.</div>
+          </div>
+        </div>
+
+        <!-- 20: Eric L. -->
+        <div class="tcard">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"If you need to find an apartment in the Metroplex, Apartment Agents is your best way to locate what you need. I have used their services 3 times. I cannot say enough good about Cindy and the team. Very professional and saved me a lot of time."</p>
+          <div style="display:flex; align-items:center; gap:12px;">
+            <div class="tavatar" style="background:#FFD67B; color:#0F1338;" aria-hidden="true">EL</div>
+            <div class="tname">Eric L.</div>
+          </div>
+        </div>
+
+        <!-- 21: Callie D. -->
+        <div class="tcard">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"Apartment Agents is AMAZING!!! My boyfriend and I had gone to look at apartments on our own 4&ndash;5 times. We thought we had exhausted all our options, until we found Apartment Agents! Cindy Little was our agent, and she was super helpful, professional, quick at responding, and just a HUGE HELP! I told her where we wanted to be and the things we wanted, and she sent me a personalized list that checked all the boxes. I wouldn't have found a place to live if it wasn't for Cindy's help!"</p>
+          <div style="display:flex; align-items:center; gap:12px;">
+            <div class="tavatar" style="background:#AECD81; color:#0F1338;" aria-hidden="true">CD</div>
+            <div class="tname">Callie D.</div>
+          </div>
+        </div>
+
+        <!-- 22: Michael C. -->
+        <div class="tcard">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"I cannot thank Jeff enough for his help in finding an apartment. I gave him the challenge of finding a 3-month lease that balances the needs of two work locations, and his work was INCREDIBLE. He was extremely responsive to my feedback, and was able to quickly narrow down which option would be the best fit for me. Loving the apartment he found for me!"</p>
+          <div style="display:flex; align-items:center; gap:12px;">
+            <div class="tavatar" style="background:#F5736C; color:#fff;" aria-hidden="true">MC</div>
+            <div class="tname">Michael C.</div>
+          </div>
+        </div>
+
+        <!-- 23: Adolph E. -->
+        <div class="tcard">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"It only took Cindy what felt like a matter of minutes to return a list of apartments to me that were directly aligned to my requirements. Within a week I had seen 3 places and made a decision for one of them. Customer experience is what drives loyalty and Cindy has made sure my experience will drive loyalty for a long time to come. Cindy is most definitely an expert in her field and it was a memorable experience working with her."</p>
+          <div style="display:flex; align-items:center; gap:12px;">
+            <div class="tavatar" style="background:#9DAAF2; color:#fff;" aria-hidden="true">AE</div>
+            <div class="tname">Adolph E.</div>
+          </div>
+        </div>
+
+      </div>
+
+      <p style="text-align:center; margin:var(--s5) 0 0;">
+        <a href="https://share.google/tMcbzN3GUeJdmye3K" target="_blank" rel="noopener" class="review-link">
+          See all our reviews
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M7 7h10v10"/></svg>
+        </a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ══════════ THE SAME FORM AGAIN, after the reviews ══════════ -->
+  <section class="survey-sec survey-sec--end" id="survey-end">
+    <div class="wrap-narrow">
+      <div class="form-card form-card--light survey-card">
+        <h2 class="form-card__title deal-title-2">Let's get you more information on <span class="deal-label">Watterscape Urban Residential</span> and other apartments you'll love.</h2>
+        <div class="survey-frame">
+          <iframe
+            data-src="https://api.leadconnectorhq.com/widget/survey/HTXW30b5cVIQacSCY73c"
+            style="border:none; width:100%; min-height:420px;"
+            scrolling="no"
+            id="HTXW30b5cVIQacSCY73c-end"
+            title="Apartment search sign-up form"></iframe>
+        </div>
+        <p class="form-micro">No cost, no obligation, no spam.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- phones: a quiet bar with today's price that follows the reader once the form has scrolled away -->
+  <a href="#survey" class="dl-sticky" id="dl-sticky" aria-hidden="true" tabindex="-1">
+    <span class="dl-sticky-price"><span data-dl="price-sticky">Watterscape Urban Residential</span></span>
+    <span class="dl-sticky-btn">Get this deal <svg xmlns="http://www.w3.org/2000/svg" viewBox="7 4 9 16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="width:0.525em; height:1.05em; margin-left:4px;"><polyline points="9 18 15 12 9 6"></polyline></svg></span>
+  </a>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <h4>Menu</h4>
+        <ul>
+          <li><a href="#survey">Get My Free Matches</a></li>
+          <li><a href="how-it-works.html">How it Works</a></li>
+          <li><a href="rewards.html">Up to $250 Cash Back</a></li>
+          <li><a href="claim-reward.html">Claim Your Reward</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Learn More</h4>
+        <ul>
+          <li><a href="https://apartmentagents.com/claim-reward/">Report Your Lease</a></li>
+          <li><a href="reward-terms.html">Reward Terms</a></li>
+          <li><a href="https://apartmentagents.com/blog/">Blog</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <p>Dallas Office<br>
+          <a href="tel:+19729937300">(972) 993-7300</a><br>
+          <a href="mailto:dallas@apartmentagents.com">dallas@apartmentagents.com</a><br>
+          2626 Cole Ave Ste 370<br>Dallas, TX 75204
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>Currently Accepting Followers</h4>
+        <div class="social-icons">
+          <a href="https://www.instagram.com/apartmentagents/" class="social-icon" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.facebook.com/ApartmentAgents/" class="social-icon" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Apartment Agents. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="terms-of-use.html">Terms of Use</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="fair-housing.html">Fair Housing</a>
+        <a href="accessibility-statement.html">Accessibility</a>
+      </div>
+    </div>
+    <div style="max-width:1200px; margin:16px auto 0; padding-top:16px; border-top:1px solid rgba(255,255,255,0.06);">
+      <p style="font-size:0.92rem; color:#fff; line-height:1.8; margin:0;">
+        <a href="https://assets.cdn.filesafe.space/dicPu1hcmuvx71Ae8q1b/media/6ac84b7e195f9172ed021538.pdf" target="_blank" rel="noopener" style="color:#fff; text-decoration:underline;">Texas Real Estate Commission Information About Brokerage Services</a><br>
+        <a href="https://assets.cdn.filesafe.space/dicPu1hcmuvx71Ae8q1b/media/6ac84b7e195f9172ed02152e.pdf" target="_blank" rel="noopener" style="color:#fff; text-decoration:underline;">Texas Real Estate Commission Consumer Protection Notice</a><br>
+        TREC Broker #505184. Any rebate offer(s) is subject to principal consent and restrictions.<br>
+        APARTMENT AGENTS and related marks are registered trademarks of JLC Real Estate, Inc.<br>
+        Copyright &copy; 2026 JLC Real Estate, Inc. All Rights Reserved.
+      </p>
+    </div>
+  </footer>
+
+  <script type="application/json" id="dl-snapshot">{"ok":true,"dealId":"D603","property":{"name":"Watterscape Urban Residential","address":"930 Ridgeview Dr","city":"Allen","zip":"75013","yearBuilt":2023,"description":"Opened in 2022. Interiors feature wood-style plank flooring, granite countertops with designer backsplash, stainless steel appliances, full-size washer and dryer, smart home technology including keyless entry, spacious walk-in closets, and 9 to 14-foot ceilings. Kitchen islands and relaxing soaker tubs are available in select floor plans. Community amenities include a resort-style swimming pool, 24-hour fitness center, BBQ courtyard, luxury clubhouse with teaching kitchen, dog run and pet spa with wash station, sports lounge with HD TVs, automated package lockers, bike storage area, putting greens, walking and biking trails, gaming courtyard, concierge services, and electric car charging stations.","features":["24-Hour Emergency Maintenance","5 Level Parking Garage","9 to 14-Foot Ceilings","Automated Package Lockers","BBQ Courtyard","Bike Storage Area","Dog Run and Spa","Electric Car Charging Stations","Elevator Access","Fiber optic internet in every apartment","Full-Size Washer and Dryer Included","Gaming Courtyard","Granite Countertops with Designer Backsplash","Kitchen Island","Limited Access Community","Luxury Clubhouse with Teaching Kitchen","On-Site Storage","Open Spacious Floorplans","Patio or Balconies","Pool Courtyard","Relaxing Soaker Tub","Resort Style Swimming Pool","Sleek Wood-Style Plank Flooring","Smart Home Technology including Keyless Entry","Spacious Walk-In Closets","Sports Lounge with HD TVs","Stainless Steel Kitchen Appliances","Tranquil Courtyard","Valet Trash Pick-Up","Zen Courtyard","Washer/Dryer","Air Conditioning","Dishwasher","High Speed Internet Access","Walk-In Closets","Granite Countertops","Microwave","Refrigerator","Heating","Ceiling Fans"],"appFee":50,"adminFee":150},"photos":["https://jzzqtnacbwhyatozphla.supabase.co/storage/v1/object/public/property-photos/3ff56d4d-2cd6-496a-ad06-7d6bc4dee2f2/9_7c0b02b1.jpg","https://jzzqtnacbwhyatozphla.supabase.co/storage/v1/object/public/property-photos/3ff56d4d-2cd6-496a-ad06-7d6bc4dee2f2/15_b87f548a.jpg","https://jzzqtnacbwhyatozphla.supabase.co/storage/v1/object/public/property-photos/3ff56d4d-2cd6-496a-ad06-7d6bc4dee2f2/7_0e2445ab.jpg","https://jzzqtnacbwhyatozphla.supabase.co/storage/v1/object/public/property-photos/3ff56d4d-2cd6-496a-ad06-7d6bc4dee2f2/12_a62957c8.jpg","https://jzzqtnacbwhyatozphla.supabase.co/storage/v1/object/public/property-photos/3ff56d4d-2cd6-496a-ad06-7d6bc4dee2f2/13_a3a22916.jpg","https://jzzqtnacbwhyatozphla.supabase.co/storage/v1/object/public/property-photos/3ff56d4d-2cd6-496a-ad06-7d6bc4dee2f2/14_86180604.jpg","https://jzzqtnacbwhyatozphla.supabase.co/storage/v1/object/public/property-photos/3ff56d4d-2cd6-496a-ad06-7d6bc4dee2f2/10_1eb626c5.jpg","https://jzzqtnacbwhyatozphla.supabase.co/storage/v1/object/public/property-photos/3ff56d4d-2cd6-496a-ad06-7d6bc4dee2f2/8_b568fa28.jpg"],"special":{"text":"8 to 10 weeks FREE. Terms Apply. Other fees not included.","summary":"Up to 10 weeks free rent"},"pricing":{"checkedAt":"2026-11-11T11:29:43.117+00:00","fresh":true,"startingAt":1249,"byBeds":[{"bed":1,"from":1249},{"bed":2,"from":1993}],"plans":[{"bed":1,"bath":1,"sqft":503,"rent":1249,"availableDate":null,"units":4,"name":"E1"},{"bed":1,"bath":1,"sqft":664,"rent":1459,"availableDate":"2026-11-28","units":3,"name":"A1"},{"bed":1,"bath":1,"sqft":723,"rent":1475,"availableDate":null,"units":10,"name":"A2"},{"bed":1,"bath":1,"sqft":719,"rent":1499,"availableDate":null,"units":2,"name":"A7"},{"bed":1,"bath":1,"sqft":732,"rent":1608,"availableDate":null,"units":7,"name":"A3"},{"bed":1,"bath":1.5,"sqft":863,"rent":1749,"availableDate":null,"units":5,"name":"A6"},{"bed":1,"bath":1,"sqft":1040,"rent":1925,"availableDate":"2026-11-24","units":1,"name":"A4"},{"bed":2,"bath":2,"sqft":982,"rent":1993,"availableDate":null,"units":4,"name":"B1"},{"bed":2,"bath":2,"sqft":1146,"rent":2225,"availableDate":null,"units":6,"name":"B2"},{"bed":2,"bath":2,"sqft":1336,"rent":2700,"availableDate":null,"units":3,"name":"B4"}]}}</script>
+  <script>
+    /* ── Deal page runtime ─────────────────────────────────────────────────────────────────
+       1. Both survey iframes load with this page's query string PLUS deal_id (and utm_term) for this deal.
+       2. The snapshot baked in at build time renders at once; then the agent center is asked for today's
+          numbers (/api/site/deal/D603) and the same render runs again. Any failure leaves the snapshot.
+       3. Sound toggle on the reel; sticky price bar on phones. Nothing here can throw past its own try. */
+    (function () {
+      var DEAL = 'D603';
+      var API = 'https://ac.apartmentagents.com/api/site/deal/D603';
+      var BUILT = '2026-11-11T23:32:02.384Z';
+
+      /* 1. survey iframes */
+      try {
+        var q = new URLSearchParams(window.location.search);
+        if (!q.get('deal_id')) q.set('deal_id', DEAL);
+        if (!q.get('utm_term')) q.set('utm_term', DEAL);
+        var qs = '?' + q.toString();
+        ['HTXW30b5cVIQacSCY73c', 'HTXW30b5cVIQacSCY73c-end'].forEach(function (id) {
+          var f = document.getElementById(id);
+          if (f) f.src = f.getAttribute('data-src') + qs;
+        });
+      } catch (e) {}
+
+      /* helpers */
+      var $ = function (k) { return document.querySelector('[data-dl="' + k + '"]'); };
+      var $$ = function (k) { return document.querySelectorAll('[data-dl="' + k + '"]'); };
+      var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+      var money = function (n) { return '$' + Math.round(n).toLocaleString('en-US'); };
+      var bedsWord = function (b) { return b === 0 ? 'Studio' : b === 1 ? '1 bed' : b + ' bed'; };
+      var bedsPlural = function (b) { return b === 0 ? 'Studios' : b === 1 ? '1 bedroom' : b + ' bedrooms'; };
+      var bedsFrom = function (b) { return b === 0 ? 'Studios' : b + ' bed'; };
+      var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+      var dateWord = function (iso) { var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(iso || ''); if (!m) return 'Available now'; return 'Available ' + MONTHS[+m[2] - 1] + ' ' + (+m[3]); };
+      var daysAgo = function (iso) { var t = Date.parse(iso || ''); if (!t) return null; return Math.floor((Date.now() - t) / 86400000); };
+      var checkedWord = function (iso) {
+        var d = daysAgo(iso); if (d == null) return '';
+        if (d <= 0) return 'Prices checked today';
+        if (d === 1) return 'Prices checked yesterday';
+        var dt = new Date(iso); return 'Prices checked ' + MONTHS[dt.getMonth()] + ' ' + dt.getDate();
+      };
+
+      /* 2. render */
+      function render(d) {
+        if (!d || !d.property) { try { $('price-main').hidden = true; $('beds').textContent = 'Today’s pricing is on the way. Sign up and your agent sends it over.'; } catch (e) {} return; }
+        var p = d.pricing;
+        var stale = !p || (!p.fresh && (daysAgo(p.checkedAt) == null || daysAgo(p.checkedAt) > 7));
+        var hasPrice = !!(p && p.startingAt && !stale);
+
+        var priceEl = $('price'), mainEl = $('price-main');
+        if (hasPrice) { priceEl.textContent = money(p.startingAt); mainEl.hidden = false; }
+        else { mainEl.hidden = true; }
+
+        var beds = $('beds');
+        if (hasPrice && p.byBeds && p.byBeds.length > 1) {
+          beds.textContent = p.byBeds.map(function (b) { return bedsFrom(b.bed) + ' from ' + money(b.from); }).join(' · ');
+          beds.hidden = false;
+        } else if (!hasPrice) {
+          beds.textContent = 'Today’s pricing is on the way. Sign up and your agent sends it over.';
+          beds.hidden = false;
+        } else beds.hidden = true;
+
+        var sp = $('special'), spText = $('special-text');
+        if (d.special && (d.special.summary || d.special.text)) {
+          spText.textContent = d.special.summary || d.special.text;
+          sp.title = d.special.text || '';
+          sp.hidden = false;
+        } else sp.hidden = true;
+
+        $('checked').textContent = hasPrice ? checkedWord(p.checkedAt) : '';
+
+        var sticky = $('price-sticky');
+        if (sticky) sticky.textContent = hasPrice ? 'From ' + money(p.startingAt) + '/mo' + (d.special && d.special.summary ? ' · ' + d.special.summary.replace(/^Up to /i, 'up to ').split(' + ')[0] : '') : d.property.name;
+
+        /* floor plans */
+        var list = $('plans'), more = $('plans-more'), lede = $('avail-lede');
+        var plans = (p && p.plans) ? p.plans.slice() : [];
+        list.innerHTML = '';
+        if (!plans.length) {
+          lede.textContent = 'Availability is being refreshed. Sign up and your agent sends you what’s open today.';
+          more.hidden = true;
+        } else {
+          lede.textContent = stale
+            ? 'The floor plans this community offers. Sign up and your agent sends you today’s pricing and availability.'
+            : 'Each floor plan at its lowest-priced available home. Base rent, before the special.';
+          var MAX = 10, shown = plans.slice(0, MAX), lastBed = null;
+          shown.forEach(function (pl) {
+            if (pl.bed !== lastBed) {
+              lastBed = pl.bed;
+              var h = document.createElement('li'); h.className = 'dl-plan-group'; h.textContent = bedsPlural(pl.bed == null ? 0 : pl.bed); list.appendChild(h);
+            }
+            var li = document.createElement('li'); li.className = 'dl-plan';
+            li.innerHTML =
+              '<span class="dl-plan-spec">' + esc(bedsWord(pl.bed == null ? 0 : pl.bed)) + (pl.bath != null ? ' · ' + esc(pl.bath) + ' bath' : '') + (pl.sqft ? ' · ' + esc(pl.sqft.toLocaleString('en-US')) + ' sq ft' : '') + '</span>' +
+              '<span class="dl-plan-when' + (pl.availableDate ? '' : ' is-now') + '">' + esc(dateWord(pl.availableDate)) + '</span>' +
+              (hasPrice && pl.rent ? '<span class="dl-plan-rent">' + esc(money(pl.rent)) + '<small>/mo</small></span>' : '<span class="dl-plan-rent dl-plan-rent--ask">Ask your agent</span>');
+            list.appendChild(li);
+          });
+          if (plans.length > MAX) { more.textContent = (plans.length - MAX) + ' more floor plan' + (plans.length - MAX === 1 ? '' : 's') + ' available. Your agent sends the full list.'; more.hidden = false; }
+          else more.hidden = true;
+        }
+
+        var fees = [];
+        if (d.property.appFee) fees.push('Application fee ' + money(d.property.appFee));
+        if (d.property.adminFee) fees.push('Admin fee ' + money(d.property.adminFee));
+        $('fees').textContent = fees.join(' · ');
+
+        var addr = [];
+        if (d.property.city) addr.push(d.property.city + ', TX' + (d.property.zip ? ' ' + d.property.zip : ''));
+        if (d.property.yearBuilt) addr.push('Built ' + d.property.yearBuilt);
+        $('address').textContent = addr.join(' · ');
+
+        var feats = $('features');
+        feats.innerHTML = '';
+        (d.property.features || []).slice(0, 16).forEach(function (f) { var li = document.createElement('li'); li.textContent = f; feats.appendChild(li); });
+
+        var gw = $('gallery-wrap'), g = $('gallery');
+        var photos = (d.photos || []).slice(0, 4);
+        g.innerHTML = '';
+        photos.forEach(function (u, i) {
+          var fig = document.createElement('figure'); fig.className = 'dl-shot';
+          var img = document.createElement('img'); img.src = u; img.alt = d.property.name + ' photo ' + (i + 1); img.loading = 'lazy'; img.decoding = 'async';
+          fig.appendChild(img); g.appendChild(fig);
+        });
+        gw.hidden = photos.length === 0;
+      }
+
+      var snapshot = null;
+      try { snapshot = JSON.parse(document.getElementById('dl-snapshot').textContent || 'null'); } catch (e) {}
+      try { render(snapshot); } catch (e) {}
+
+      try {
+        if (API && window.fetch) {
+          fetch(API, { headers: { Accept: 'application/json' } })
+            .then(function (r) { return r.ok ? r.json() : null; })
+            .then(function (d) { if (d && d.ok) render(d); })
+            .catch(function () {});
+        }
+      } catch (e) {}
+
+      /* 3. sound toggle */
+      try {
+        var v = document.getElementById('dl-video'), b = document.getElementById('dl-sound');
+        if (v && b) {
+          var setUI = function () {
+            var on = !v.muted;
+            b.setAttribute('aria-pressed', String(on));
+            b.setAttribute('aria-label', on ? 'Turn sound off' : 'Turn sound on');
+            b.innerHTML = '<i class="fa-solid ' + (on ? 'fa-volume-high' : 'fa-volume-xmark') + '" aria-hidden="true"></i><span>' + (on ? 'Sound on' : 'Tap for sound') + '</span>';
+            b.classList.toggle('is-on', on);
+          };
+          var toggle = function () { v.muted = !v.muted; if (!v.muted) { try { v.currentTime = 0; } catch (e) {} v.play().catch(function () {}); } setUI(); };
+          b.addEventListener('click', toggle);
+          v.addEventListener('click', toggle);
+          setUI();
+        }
+      } catch (e) {}
+
+      /* 4. sticky bar: phones only, after the first form has scrolled out of view */
+      try {
+        var bar = document.getElementById('dl-sticky'), form = document.getElementById('survey'), endForm = document.getElementById('survey-end');
+        if (bar && form && 'IntersectionObserver' in window) {
+          var formVisible = true, pastForm = false, endVisible = false;
+          var apply = function () { var show = pastForm && !formVisible && !endVisible; bar.classList.toggle('is-on', show); bar.setAttribute('aria-hidden', String(!show)); bar.tabIndex = show ? 0 : -1; };
+          new IntersectionObserver(function (es) { es.forEach(function (e) { formVisible = e.isIntersecting; if (!e.isIntersecting && e.boundingClientRect.top < 0) pastForm = true; if (e.isIntersecting) pastForm = false; }); apply(); }, { threshold: 0.05 }).observe(form);
+          if (endForm) new IntersectionObserver(function (es) { es.forEach(function (e) { endVisible = e.isIntersecting; }); apply(); }, { threshold: 0.05 }).observe(endForm);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <script src="https://api.leadconnectorhq.com/js/form_embed.js"></script>
+
+  <script>
+    function toggleMobileMenu() {
+      var menu = document.getElementById('mobile-menu');
+      var btn = document.querySelector('[aria-controls="mobile-menu"]');
+      menu.classList.toggle('hidden');
+      if (btn) btn.setAttribute('aria-expanded', String(!menu.classList.contains('hidden')));
+    }
+    function toggleFaq(btn) {
+      var item = btn.closest('.faq-item');
+      var isOpen = item.classList.contains('open');
+      /* answers open to their real height (a fixed cap cut long answers off once the text got bigger on phones) */
+      document.querySelectorAll('.faq-item.open').forEach(function (el) {
+        var c = el.querySelector('.faq-content');
+        if (c) { c.style.maxHeight = c.scrollHeight + 'px'; void c.offsetHeight; c.style.maxHeight = '0px'; }
+        el.classList.remove('open');
+        var b = el.querySelector('.faq-btn'); if (b) b.setAttribute('aria-expanded', 'false');
+      });
+      if (!isOpen) {
+        item.classList.add('open'); btn.setAttribute('aria-expanded', 'true');
+        var c = item.querySelector('.faq-content');
+        if (c) {
+          c.style.maxHeight = c.scrollHeight + 'px';
+          c.addEventListener('transitionend', function done() { c.removeEventListener('transitionend', done); if (item.classList.contains('open')) c.style.maxHeight = 'none'; });
+        }
+      }
+    }
+  </script>
+</body>
+</html>
