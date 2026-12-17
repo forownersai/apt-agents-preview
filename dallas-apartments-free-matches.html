@@ -1003,7 +1003,9 @@
         #fff;
     }
     .vsl-wrap { max-width: 520px; margin: 0 auto; }
-    .vsl-kicker { margin: 0 0 6px; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #5A68BE; }
+    /* John 2026-12-17: visitors arrive from the reel opt-in, so the line above the headline confirms their request */
+    .vsl-kicker { display: inline-flex; align-items: center; gap: 7px; margin: 0 0 10px; font-size: min(0.9rem, 3.85vw); font-weight: 700; letter-spacing: -0.005em; color: #2F6B3A; white-space: nowrap; }
+    .vsl-kicker svg { flex: none; width: 20px; height: 20px; padding: 3px; border-radius: 50%; background: #E2F0DC; color: #2F6B3A; box-sizing: border-box; }
     .vsl-h1 { margin: 0 0 14px; color: var(--navy); font-size: clamp(1.6rem, 7.3vw, 2.6rem); line-height: 1.08; letter-spacing: -0.03em; }
     .vsl-h1 .ln { display: block; }
     .vsl-h1 .hl { background: linear-gradient(180deg, transparent 58%, rgba(255,214,123,0.85) 58%, rgba(255,214,123,0.85) 92%, transparent 92%); padding: 0 2px; }
@@ -1026,10 +1028,12 @@
     .vsl-poster:active .vsl-play { transform: scale(0.96); }
     .vsl-poster:focus-visible { outline: 3px solid var(--lav); outline-offset: 3px; border-radius: 18px; }
     .vsl-next {
-      display: inline-flex; align-items: center; gap: 8px; margin: 14px 0 0; padding: 10px 6px; min-height: 44px;
+      display: inline-block; margin: 14px 0 0; padding: 10px 6px; min-height: 44px; line-height: 1.4;
       color: var(--ink-soft); font-weight: 600; font-size: 1rem; text-decoration: none; border-radius: 10px;
     }
-    .vsl-next svg { width: 18px; height: 18px; color: #5A68BE; animation: vsl-nudge 1.8s cubic-bezier(0.34, 1.56, 0.64, 1) infinite; }
+    /* two halves that each stay whole: one line on wide screens, two even lines on a phone */
+    .vsl-next .nw { display: inline-block; white-space: nowrap; }
+    .vsl-next svg { display: inline-block; width: 18px; height: 18px; margin-left: 6px; vertical-align: -3px; color: #5A68BE; animation: vsl-nudge 1.8s cubic-bezier(0.34, 1.56, 0.64, 1) infinite; }
     .vsl-next:hover { color: var(--navy); }
     .vsl-next:active { opacity: 0.7; }
     .vsl-next:focus-visible { outline: 3px solid var(--lav); outline-offset: 2px; }
@@ -1078,7 +1082,7 @@
        ═══════════════════════════════════════════════════════════════════════ -->
   <section class="vsl-sec" id="watch">
     <div class="vsl-wrap">
-      <p class="vsl-kicker">Free service · Dallas–Fort Worth</p>
+      <p class="vsl-kicker"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>The information you requested is on its way</p>
       <h1 class="vsl-h1"><span class="ln">Same rent. Best specials.</span> <span class="ln"><span class="hl">Up to $250</span> on us.</span></h1>
       <div class="vsl-frame">
           <script src="https://fast.wistia.com/player.js" async></script>
@@ -1086,9 +1090,7 @@
           <style>wistia-player[media-id='nkqrmikrc4']:not(:defined) { background: center / contain no-repeat url('https://fast.wistia.com/embed/medias/nkqrmikrc4/swatch'); display: block; filter: blur(5px); padding-top: 125%; }</style>
           <wistia-player media-id="nkqrmikrc4" aspect="0.8" autoplay player-color="0d6efd" still-url="https://embed-ssl.wistia.com/deliveries/8ee7e69d232abf8fdbc673105a884124bd14bdf0.jpg"></wistia-player>
       </div>
-      <a href="#survey" class="vsl-next">Your free matches start right here
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
-      </a>
+      <a href="#survey" class="vsl-next"><span class="nw">Get instant access to</span> <span class="nw">our apartment listings<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a>
     </div>
   </section>
 
