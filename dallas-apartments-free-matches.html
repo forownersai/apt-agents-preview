@@ -1122,6 +1122,40 @@
     </div>
   </section>
   <script src="https://api.leadconnectorhq.com/js/form_embed.js"></script>
+  <script>
+    (function () {
+      var f = document.getElementById('HTXW30b5cVIQacSCY73c'), vsl = document.getElementById('watch');
+      if (!f) return;
+      var tapped = false, closed = false, lastH = 0, initAt = 0;
+      // a tap inside the form moves focus into its iframe (not every phone reports this, hence the position test below)
+      window.addEventListener('blur', function () { setTimeout(function () { if (document.activeElement === f) tapped = true; }, 0); });
+      function headerBottom() { var n = document.querySelector('nav.fixed'); return n ? Math.max(0, n.getBoundingClientRect().bottom) : 0; }
+      function toForm() { window.scrollTo(0, Math.max(0, f.getBoundingClientRect().top + window.pageYOffset - headerBottom() - 8)); }
+      window.addEventListener('message', function (e) {
+        if (typeof e.data !== 'string' || e.data.indexOf('[iFrameSizer]' + f.id + ':') !== 0) return;
+        var parts = e.data.split(':'), h = parseFloat(parts[1]) || 0, prev = lastH;
+        lastH = h;
+        if (parts[3] === 'init' || !prev) { initAt = Date.now(); return; }
+        var grew = h - prev;
+        if (Math.abs(grew) < 2) return;
+        // answering means the visitor is on the form: focus went into it, or its top is in the upper half of the screen
+        var onForm = tapped || (Date.now() - initAt > 2500 && f.getBoundingClientRect().top < window.innerHeight / 2);
+        if (!onForm) return;
+        setTimeout(function () {            // let iframe-resizer apply the new height first
+          if (!closed && vsl) {
+            closed = true;
+            var p = vsl.querySelector('wistia-player');
+            try { if (p && p.pause) p.pause(); } catch (err) {}
+            vsl.style.display = 'none';
+            toForm();
+            return;
+          }
+          if (grew > 0 && grew < 30) return;   // an error line under a field, not a new question
+          if (f.getBoundingClientRect().top < headerBottom()) toForm();
+        }, 60);
+      });
+    })();
+  </script>
 
 
   <footer class="site-footer">
